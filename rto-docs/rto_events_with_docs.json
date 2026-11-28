@@ -255,6 +255,141 @@
     "documents": []
   },
   {
+    "title": "SPF Meeting",
+    "date": "2026-12-14",
+    "time": "10:00 a.m. - 12:00 p.m.",
+    "rto": "PJM",
+    "committee": "SPF",
+    "source_url": "https://www.pjm.com/calendar",
+    "detail_url": null,
+    "materials_url": "https://www.pjm.com/committees-and-groups/meeting-center.aspx",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "SPF (Strategic Planning Forum) is PJM's broad governance/strategic body; without an agenda showing specific topics, a generic SPF meeting notice does not indicate coverage of hydro-relevant market design, revenue mechanisms, or compliance obligations\u2014the three axes NHA screens for.",
+    "meeting_screened_at": "2026-11-28 20:11:49",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "Interconnection Process Subcommittee Meeting",
+    "date": "2026-12-14",
+    "time": "1:00 p.m. - 4:00 p.m.",
+    "rto": "PJM",
+    "committee": "Interconnection Process Subcommittee",
+    "source_url": "https://www.pjm.com/calendar",
+    "detail_url": null,
+    "materials_url": "https://www.pjm.com/committees-and-groups/meeting-center.aspx",
+    "meeting_hydro_relevant": true,
+    "meeting_hydro_reason": "PJM Interconnection Process Subcommittee meetings regularly address queue reform, deliverability, surplus interconnection service, and participation pathways (Order 2023 implementation) that directly affect hydro and storage project interconnection timelines, costs, and strategic options.",
+    "meeting_screened_at": "2026-11-28 20:11:51",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "NEPOOL Membership Subcommittee Meeting",
+    "date": "2026-12-14",
+    "time": "3:00 PM",
+    "rto": "ISO-NE",
+    "committee": "Membership Subcommittee",
+    "source_url": "https://www.iso-ne.com/calendar",
+    "detail_url": "https://www.iso-ne.com/calendar?eventId=160357",
+    "materials_url": null,
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "Membership Subcommittee meetings address corporate governance, membership eligibility, and administrative procedures rather than market-design mechanisms affecting hydro revenue, obligations, or strategic options.",
+    "meeting_screened_at": "2026-11-28 20:11:53",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "NEPOOL Meter Reader Working Group Meeting",
+    "date": "2026-12-14",
+    "time": "3:00 PM",
+    "rto": "ISO-NE",
+    "committee": "Meter Reader Working Group",
+    "source_url": "https://www.iso-ne.com/calendar",
+    "detail_url": "https://www.iso-ne.com/calendar?eventId=160210",
+    "materials_url": null,
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "Meter Reader Working Group meetings address routine metering administration and IT operations that do not touch revenue formation, compliance obligations, or strategic options for hydropower and pumped-storage operators.",
+    "meeting_screened_at": "2026-11-28 20:11:54",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "OWG Meeting",
+    "date": "2026-12-14",
+    "time": "9:30 AM",
+    "rto": "ERCOT",
+    "committee": "Operations Working Group",
+    "source_url": "https://www.ercot.com/calendar",
+    "detail_url": "https://www.ercot.com/calendar/12142026-OWG-Meeting-_-Webex",
+    "materials_url": "https://www.ercot.com/calendar/12142026-OWG-Meeting-_-Webex",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "ERCOT Operations Working Group meetings typically address operational procedures, IT systems, dispatch protocols, and administrative logistics in a region with no hydropower fleet and no cross-market market-design relevance to hydro revenue, obligations, or strategic options.",
+    "meeting_screened_at": "2026-11-28 20:12:01",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "TXSETLP Meeting",
+    "date": "2026-12-14",
+    "time": "9:30 AM",
+    "rto": "ERCOT",
+    "committee": "Texas Standard Electronic Transactions/Load Profiling Working Group",
+    "source_url": "https://www.ercot.com/calendar",
+    "detail_url": "https://www.ercot.com/calendar/12142026-TXSETLP-Meeting",
+    "materials_url": "https://www.ercot.com/calendar/12142026-TXSETLP-Meeting",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "The Texas Standard Electronic Transactions/Load Profiling Working Group focuses on retail-market data-transport and billing mechanics, which fall outside hydropower's market-design interests regardless of RTO.",
+    "meeting_screened_at": "2026-11-28 20:12:03",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "CMWG Meeting",
+    "date": "2026-12-14",
+    "time": "10:00 AM",
+    "rto": "ERCOT",
+    "committee": "Congestion Management Working Group",
+    "source_url": "https://www.ercot.com/calendar",
+    "detail_url": "https://www.ercot.com/calendar/12142026-CMWG-Meeting-_-Webex",
+    "materials_url": "https://www.ercot.com/calendar/12142026-CMWG-Meeting-_-Webex",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "Congestion management working groups typically address transmission congestion, dispatch procedures, and nodal pricing mechanics that are common across all RTOs; while this touches energy price formation, the ERCOT context (Texas has no hydropower) and working-group scope (operational congestion, not storage participation, ancillary-service design, or capacity accreditation) make it unlikely to contain hydro-specific or storage-precedent material that NHA members tracking cross-market comparisons would need.",
+    "meeting_screened_at": "2026-11-28 20:12:05",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "DSWG Meeting",
+    "date": "2026-12-14",
+    "time": "1:00 PM",
+    "rto": "ERCOT",
+    "committee": "Demand Side Working Group",
+    "source_url": "https://www.ercot.com/calendar",
+    "detail_url": "https://www.ercot.com/calendar/12142026-DSWG-Meeting-_-Webex",
+    "materials_url": "https://www.ercot.com/calendar/12142026-DSWG-Meeting-_-Webex",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "Demand Side Working Group agendas typically address retail demand-response, customer engagement, and load-management programs with no bearing on hydropower revenue mechanisms, storage participation, or market-design rules affecting dispatchable resources.",
+    "meeting_screened_at": "2026-11-28 20:12:07",
+    "issues": [],
+    "documents": []
+  },
+  {
+    "title": "TDTMS Meeting",
+    "date": "2026-12-14",
+    "time": "1:30 PM",
+    "rto": "ERCOT",
+    "committee": "Texas Data Transport and MarkeTrak Systems Working Group",
+    "source_url": "https://www.ercot.com/calendar",
+    "detail_url": "https://www.ercot.com/calendar/12142026-TDTMS-Meeting-_-Webex",
+    "materials_url": "https://www.ercot.com/calendar/12142026-TDTMS-Meeting-_-Webex",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "Data transport and MarkeTrak systems are IT and billing administration topics with no connection to hydro market design, revenue mechanisms, operational obligations, or strategic options.",
+    "meeting_screened_at": "2026-11-28 20:12:08",
+    "issues": [],
+    "documents": []
+  },
+  {
     "title": "IPSAC - NY/NE Meeting",
     "date": "2026-12-11",
     "time": "9:00 a.m. - 12:00 p.m.",
@@ -480,7 +615,7 @@
     "date": "2026-12-11",
     "time": "2:00 PM",
     "rto": "ISO-NE",
-    "committee": "Planning Advisory Committee",
+    "committee": "Interregional Planning Stakeholder Advisory Committee",
     "source_url": "https://www.iso-ne.com/calendar",
     "detail_url": "https://www.iso-ne.com/calendar?eventId=165343",
     "materials_url": null,
@@ -15258,7 +15393,7 @@
   {
     "title": "EGCS Meeting",
     "date": "2026-11-20",
-    "time": "1:00 p.m. - 4:00 p.m.",
+    "time": "10:00 a.m. - 12:00 p.m.",
     "rto": "PJM",
     "committee": "EGCS",
     "source_url": "https://www.pjm.com/calendar",
@@ -90427,7 +90562,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:06:22",
+    "meeting_screened_at": "2026-11-28 19:47:19",
     "issues": [],
     "documents": [
       {
@@ -90462,7 +90597,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:06:43",
+    "meeting_screened_at": "2026-11-28 19:47:40",
     "issues": [],
     "documents": [
       {
@@ -90497,7 +90632,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:07:04",
+    "meeting_screened_at": "2026-11-28 19:48:01",
     "issues": [],
     "documents": [
       {
@@ -90532,7 +90667,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:07:25",
+    "meeting_screened_at": "2026-11-28 19:48:22",
     "issues": [],
     "documents": [
       {
@@ -90567,7 +90702,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:07:47",
+    "meeting_screened_at": "2026-11-28 19:48:43",
     "issues": [],
     "documents": [
       {
@@ -90602,7 +90737,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:08:08",
+    "meeting_screened_at": "2026-11-28 19:49:04",
     "issues": [],
     "documents": [
       {
@@ -98228,7 +98363,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-26 21:08:29",
+    "meeting_screened_at": "2026-11-28 19:49:25",
     "issues": [],
     "documents": [
       {
