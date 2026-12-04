@@ -325,6 +325,17 @@
     const meetingHydro = raw.meeting_hydro_relevant === true;
     const hasHydroDocs = documents.some(d => d.hydro_relevant);
 
+    // Why the meeting counts as hydro-relevant, or null if it does not.
+    // Stage 1 judges the title alone and is never revisited, so a meeting
+    // can be relevant on its documents after being rejected on its title.
+    // Same rule as effective_meeting_hydro() in rto-docs/db/database.py,
+    // which the feed carries as meeting_hydro_effective / _basis; derived
+    // here from the normalized documents so older feeds give the same answer.
+    const hydroBasis = meetingHydro && hasHydroDocs ? "both"
+      : meetingHydro ? "meeting_screen"
+      : hasHydroDocs ? "documents"
+      : null;
+
     // Screening state. A meeting is pending until Stage 1 has judged it; its
     // documents are pending only where Stage 2 will actually read them —
     // after a "yes" at Stage 1, or for the RTOs whose docs are screened
@@ -390,7 +401,8 @@
       pendingDocCount,
       documents,
       hydroDocCount: documents.filter(d => d.hydro_relevant).length,
-      isRelevant: meetingHydro || hasHydroDocs,
+      isRelevant: hydroBasis !== null,
+      hydroBasis,
       topics,
       directness,
       issues,
@@ -547,8 +559,14 @@
       if (e.materialsUrl) out.push(`- **Materials:** ${e.materialsUrl}`);
       out.push("");
 
-      if (e.meetingHydroReason) {
+      // meetingHydroReason is Stage 1's reason for whichever verdict it
+      // reached. On a documents-basis meeting that verdict was "no", so the
+      // text is a rejection and must not be printed as the reason it's here.
+      if (e.meetingHydroRelevant && e.meetingHydroReason) {
         out.push(`**Why hydro-relevant:** ${e.meetingHydroReason}`);
+        out.push("");
+      } else if (e.hydroBasis === "documents") {
+        out.push(`**Why hydro-relevant:** ${e.hydroDocCount} posted document${e.hydroDocCount === 1 ? " is" : "s are"} flagged hydro-relevant (the title-only meeting screen did not flag this meeting).`);
         out.push("");
       }
 

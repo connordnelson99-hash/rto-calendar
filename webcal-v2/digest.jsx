@@ -217,7 +217,7 @@ const DigestModal = ({ open, onClose, onOpenEvent }) => {
                           <RtoTag rto={e.rto} meta={e.rtoMeta}/>
                           <span style={{ fontSize: 13, fontWeight: 500 }}>{e.title}</span>
                         </div>
-                        {e.meetingHydroReason && (
+                        {e.meetingHydroRelevant && e.meetingHydroReason && (
                           <div style={{ fontSize: 12, color: "var(--hydro-strong)", lineHeight: 1.5 }}>
                             ▲ {e.meetingHydroReason}
                           </div>

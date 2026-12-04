@@ -22,7 +22,9 @@ flow is two passes:
 
     1. --json  emits the window's hydro-relevant meetings as candidates, with
        the context needed to judge them (committee, initiative phase, posted
-       document titles, the screener's reason).
+       document titles, the screener's reason). A meeting is hydro-relevant
+       when the title screen said so OR any of its posted documents is
+       flagged; candidate_basis says which.
     2. --pick  renders an explicitly chosen set of candidate ids.
 
 Between those two calls the agent applies the protocol. See the "Meetings
@@ -168,6 +170,37 @@ def event_id(ev):
     return f"{rto}-{mmdd}-{digest}"
 
 
+def hydro_basis(ev):
+    """Why a meeting counts as hydro-relevant, or None if it does not.
+
+    "meeting_screen"  Stage 1 said yes from the title, no flagged documents
+    "documents"       Stage 1 said no (or never ran) but at least one posted
+                      document is flagged
+    "both"            both of the above
+
+    Stage 1 sees a title and nothing else and is never revisited, so a
+    generically titled meeting ("Business Issues Committee") stays rejected
+    even when all twenty of its documents are flagged. Counting documents is
+    what keeps such a meeting pickable.
+
+    Reads the feed's own meeting_hydro_basis when the export provides it and
+    derives it otherwise, so a feed written before that field existed gives
+    the same answer. Mirrors effective_meeting_hydro() in db/database.py.
+    """
+    if "meeting_hydro_basis" in ev:
+        return ev["meeting_hydro_basis"]
+    by_meeting = ev.get("meeting_hydro_relevant") is True
+    by_docs = any(doc.get("hydro_relevant") is True
+                  for doc in (ev.get("documents") or []))
+    if by_meeting and by_docs:
+        return "both"
+    if by_meeting:
+        return "meeting_screen"
+    if by_docs:
+        return "documents"
+    return None
+
+
 def candidate_payload(selected, start, end, label):
     """Everything the agent needs to apply the inclusion bar to a meeting.
 
@@ -200,8 +233,15 @@ def candidate_payload(selected, start, end, label):
             "detail_url": ev.get("detail_url") or "",
             "materials_url": ev.get("materials_url") or "",
             "source_url": ev.get("source_url") or "",
+            # Why this meeting is a candidate: "meeting_screen", "documents"
+            # or "both" (null only under --all).
+            "candidate_basis": hydro_basis(ev),
             # Stage-1 verdict: judged from title and committee alone, with no
-            # materials. Useful as a starting point, not as a ranking.
+            # materials. Useful as a starting point, not as a ranking. On a
+            # "documents" candidate Stage 1 said no (false) or never ran
+            # (null), so screened_reason is at best a rejection written
+            # before materials existed: go by the document titles instead.
+            "screened_relevant": ev.get("meeting_hydro_relevant"),
             "screened_reason": ev.get("meeting_hydro_reason") or "",
             "initiatives": [
                 {
@@ -330,7 +370,7 @@ def select_events(events, start, end, include_all):
         d = parse_date(ev.get("date", ""))
         if d is None or d < start or d > end:
             continue
-        if not include_all and not ev.get("meeting_hydro_relevant"):
+        if not include_all and hydro_basis(ev) is None:
             continue
         out.append((d, ev))
     out.sort(key=lambda t: (t[0], (t[1].get("time") or "")))

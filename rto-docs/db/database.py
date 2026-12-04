@@ -699,6 +699,35 @@ def _load_evidence(raw):
     return val if isinstance(val, list) else []
 
 
+def effective_meeting_hydro(meeting_flag, doc_flags):
+    """Meeting-level relevance once posted documents are taken into account.
+
+    Stage 1 judges a meeting from its title alone and is never revisited, so
+    a generic title ("Business Issues Committee") stays rejected even after
+    every document attached to it is flagged. The stored verdict is left
+    untouched; this derives the answer consumers should act on.
+
+    Returns (effective, basis):
+        effective  True if Stage 1 said yes OR any document is flagged.
+                   Otherwise the Stage 1 value, preserving its three states:
+                   False = screened and rejected, None = never screened.
+        basis      "meeting_screen" | "documents" | "both", or None when
+                   effective is not True.
+
+    Mirrored in webcal-v2/data.js (buildEvent) and, for feeds exported before
+    these fields existed, in build_meetings_email.py (hydro_basis).
+    """
+    by_meeting = meeting_flag is True
+    by_docs = any(f is True for f in doc_flags)
+    if by_meeting and by_docs:
+        return True, "both"
+    if by_meeting:
+        return True, "meeting_screen"
+    if by_docs:
+        return True, "documents"
+    return meeting_flag, None
+
+
 def export_calendar_json(conn, output_path=None):
     """Export meetings + documents as JSON for the web calendar."""
     rows = conn.execute("""
@@ -809,6 +838,14 @@ def export_calendar_json(conn, output_path=None):
                         "issues": [dict(r) for r in issue_rows],
                         "stakeholders": [dict(r) for r in stakeholder_rows],
                     })
+
+        # Derived, not stored: meeting_hydro_relevant stays the raw Stage 1
+        # verdict so the pending/rejected distinction above survives.
+        effective, basis = effective_meeting_hydro(
+            event["meeting_hydro_relevant"],
+            [d["hydro_relevant"] for d in event["documents"]])
+        event["meeting_hydro_effective"] = effective
+        event["meeting_hydro_basis"] = basis
 
         events.append(event)
 
