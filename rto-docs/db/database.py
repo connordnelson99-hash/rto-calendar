@@ -244,6 +244,10 @@ def migrate_db(conn):
         ("hydro_relevant",        "INTEGER"),
         ("hydro_relevance_reason","TEXT"),
         ("meeting_screened_at",   "TIMESTAMP"),
+        # How many documents the meeting had when Stage 1 last judged it.
+        # NULL on verdicts that predate the column. Stage 1 reopens a recent
+        # rejection once more documents have been posted than this.
+        ("screened_doc_count",    "INTEGER"),
     ]
     for col, col_type in mtg_additions:
         if col not in mtg_existing:
@@ -364,15 +368,21 @@ def save_extracted_text(conn, doc_id, text):
     conn.commit()
 
 
-def save_meeting_screening(conn, meeting_id, hydro_relevant, reason):
-    """Store Stage 1 screening result for a meeting."""
+def save_meeting_screening(conn, meeting_id, hydro_relevant, reason,
+                           doc_count=None):
+    """Store Stage 1 screening result for a meeting.
+
+    `doc_count` is how many documents the meeting had when it was judged, so
+    a later run can tell that more have been posted since.
+    """
     conn.execute("""
         UPDATE meetings
         SET hydro_relevant = ?,
             hydro_relevance_reason = ?,
-            meeting_screened_at = CURRENT_TIMESTAMP
+            meeting_screened_at = CURRENT_TIMESTAMP,
+            screened_doc_count = ?
         WHERE id = ?
-    """, (1 if hydro_relevant else 0, reason, meeting_id))
+    """, (1 if hydro_relevant else 0, reason, doc_count, meeting_id))
     conn.commit()
 
 

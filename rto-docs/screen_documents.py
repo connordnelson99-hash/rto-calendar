@@ -163,6 +163,48 @@ Answer in exactly this JSON format (no other text):
 }}
 """
 
+# Used in place of MEETING_PROMPT when the meeting already has posted
+# materials. A standing committee's title ("Members Committee", "Board of
+# Governors") says nothing about its agenda; the document titles usually do.
+# A meeting with no documents gets MEETING_PROMPT unchanged.
+MEETING_MATERIALS_PROMPT = """\
+Evaluate whether this RTO/ISO meeting is likely to contain content relevant
+to the hydropower and pumped-storage industry based on its title, its
+committee, and the titles of the materials posted for it.
+
+Meeting:
+  RTO: {rto}
+  Committee: {committee}
+  Title: {title}
+  Date: {meeting_date}
+
+Posted materials ({doc_count} documents, titles only):
+{doc_titles}
+
+Where the materials say more than the meeting title does, judge by the
+materials: a senior or standing committee with a generic title is relevant
+when any listed item is. Agendas, minutes, rosters and notices carry no
+signal either way.
+
+Answer in exactly this JSON format (no other text):
+{{
+  "relevant": true or false,
+  "reason": "one sentence explaining why or why not"
+}}
+"""
+
+# Stage 1 prompt budget for document titles.
+MEETING_PROMPT_MAX_TITLES = 40
+MEETING_PROMPT_TITLE_CHARS = 140
+
+# Stage 1 reopens a rejection when more documents have been posted since, but
+# only for meetings this recent. The window matches the scraper's lookback in
+# .github/workflows/scrape.yml, the only range where new documents still
+# arrive, and it must stay well inside prune_extracted_text's 60 days: a
+# meeting flipped to relevant after its documents' text was pruned would have
+# them judged by Stage 2 on title alone.
+STAGE1_REOPEN_DAYS = 16
+
 # ── Topic taxonomy ──────────────────────────────────────────────────────────
 # Controlled vocabulary for per-document topic tags. These drive the
 # calendar UI's topic filter and deterministic corpus pivots, so values
@@ -614,17 +656,47 @@ def _call_claude(client, prompt, schema, max_tokens=256):
         raise ScreeningError(f"unparseable JSON despite schema: {e}") from e
 
 
-def screen_meeting(client, meeting_row, dry_run=False):
-    """
-    Stage 1: Screen a meeting by title + committee.
-    Returns (relevant: bool, reason: str).
-    """
-    prompt = MEETING_PROMPT.format(
+def meeting_doc_titles(conn, meeting_id):
+    """Distinct titles of a meeting's documents, in posting order."""
+    rows = conn.execute(
+        "SELECT title, filename FROM documents WHERE meeting_id = ? ORDER BY id",
+        (meeting_id,)).fetchall()
+    seen, out = set(), []
+    for r in rows:
+        t = " ".join((r["title"] or r["filename"] or "").split())
+        if t and t.lower() not in seen:
+            seen.add(t.lower())
+            out.append(t)
+    return out
+
+
+def build_meeting_prompt(meeting_row, doc_titles=None):
+    """Stage 1 prompt: title and committee only when nothing is posted yet,
+    plus the posted materials' titles once there are any."""
+    fields = dict(
         rto=meeting_row["rto"] or "",
         committee=meeting_row["committee"] or "",
         title=meeting_row["title"] or "",
         meeting_date=meeting_row["meeting_date"] or "",
     )
+    if not doc_titles:
+        return MEETING_PROMPT.format(**fields)
+
+    shown = doc_titles[:MEETING_PROMPT_MAX_TITLES]
+    lines = [f"  - {t[:MEETING_PROMPT_TITLE_CHARS]}" for t in shown]
+    if len(doc_titles) > len(shown):
+        lines.append(f"  (+{len(doc_titles) - len(shown)} more not listed)")
+    return MEETING_MATERIALS_PROMPT.format(
+        doc_count=len(doc_titles), doc_titles="\n".join(lines), **fields)
+
+
+def screen_meeting(client, meeting_row, dry_run=False, doc_titles=None):
+    """
+    Stage 1: Screen a meeting by title + committee, plus the titles of its
+    posted documents when it has any.
+    Returns (relevant: bool, reason: str).
+    """
+    prompt = build_meeting_prompt(meeting_row, doc_titles)
 
     if dry_run:
         print(f"\n--- DRY RUN (meeting {meeting_row['id']}) ---")
@@ -791,27 +863,60 @@ def screen_document(client, doc_row, dry_run=False):
 
 # ── Stage runners ────────────────────────────────────────────────────────────
 
-def run_stage1(conn, client, rto_filter=None, rescreen=False, dry_run=False):
-    """Screen meetings by title/committee. Returns count of relevant meetings."""
+def stage1_query(rto_filter=None, rescreen=False):
+    """SQL + params for the meetings Stage 1 should judge this run.
+
+    Without --rescreen that is every meeting never screened, plus recent
+    rejections that have gained documents since they were judged. The second
+    group is what catches a generically titled meeting (PJM Members
+    Committee, CAISO Board of Governors) once its agenda is posted: on title
+    alone it is rejected, and Stage 2 never reads a rejected meeting's
+    documents for these RTOs, so nothing else would ever look again.
+
+    RTOs in STAGE2_ALL_DOCS_RTOS are left out of the reopen: every one of
+    their documents is screened on its own text regardless, and the export's
+    meeting_hydro_effective already counts a meeting with a flagged document.
+    """
     where = []
     params = []
 
     if not rescreen:
-        where.append("meeting_screened_at IS NULL")
+        where.append(f"""(
+            m.meeting_screened_at IS NULL
+            OR (m.hydro_relevant = 0
+                AND m.rto NOT IN {STAGE2_ALL_DOCS_RTOS_SQL}
+                AND m.meeting_date >= date('now', '-{int(STAGE1_REOPEN_DAYS)} days')
+                AND (SELECT COUNT(*) FROM documents d WHERE d.meeting_id = m.id)
+                    > COALESCE(m.screened_doc_count, 0)))""")
     if rto_filter:
-        where.append("rto = ?")
+        where.append("m.rto = ?")
         params.append(rto_filter.upper())
 
-    sql = "SELECT id, rto, committee, title, meeting_date FROM meetings"
+    sql = """SELECT m.id, m.rto, m.committee, m.title, m.meeting_date,
+                    m.meeting_screened_at,
+                    (SELECT COUNT(*) FROM documents d
+                     WHERE d.meeting_id = m.id) AS doc_count
+             FROM meetings m"""
     if where:
         sql += " WHERE " + " AND ".join(where)
-    sql += " ORDER BY meeting_date DESC"
+    sql += " ORDER BY m.meeting_date DESC"
+    return sql, params
+
+
+def run_stage1(conn, client, rto_filter=None, rescreen=False, dry_run=False):
+    """Screen meetings by title/committee and posted document titles.
+    Returns count of relevant meetings."""
+    sql, params = stage1_query(rto_filter, rescreen)
 
     meetings = conn.execute(sql, params).fetchall()
     print(f"\n{'='*60}")
     print(f"  Stage 1: Meeting Screening")
     print(f"{'='*60}")
     print(f"  {len(meetings)} meetings to screen\n")
+    reopened = sum(1 for m in meetings if m["meeting_screened_at"] is not None)
+    if reopened and not rescreen:
+        print(f"  ({reopened} are earlier rejections with documents posted "
+              f"since)\n")
 
     if not meetings:
         print("  Nothing to screen.")
@@ -823,13 +928,15 @@ def run_stage1(conn, client, rto_filter=None, rescreen=False, dry_run=False):
         print(f"  [{i}/{len(meetings)}] {label}", end=" ... ", flush=True)
 
         try:
-            relevant, reason = screen_meeting(client, m, dry_run)
+            titles = meeting_doc_titles(conn, m["id"]) if m["doc_count"] else []
+            relevant, reason = screen_meeting(client, m, dry_run, titles)
             # Same hazard as Stage 2: the dry-run verdict is a placeholder
             # (relevant=True, reason="dry-run"), and saving it would mark every
             # matched meeting hydro-relevant — which then opens the Stage-2 gate
             # for all of their documents.
             if not dry_run:
-                save_meeting_screening(conn, m["id"], relevant, reason)
+                save_meeting_screening(conn, m["id"], relevant, reason,
+                                       doc_count=m["doc_count"])
             flag = "YES" if relevant else "no"
             print(f"{flag} — {reason[:80]}")
             if relevant:
