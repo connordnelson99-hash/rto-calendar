@@ -837,8 +837,8 @@
     "rto": "ERCOT",
     "committee": "Supply Analysis Working Group",
     "source_url": "https://www.ercot.com/calendar",
-    "detail_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting-_-Webex",
-    "materials_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting-_-Webex",
+    "detail_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
+    "materials_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
     "meeting_hydro_relevant": false,
     "meeting_hydro_reason": "The Inverter-Based Resource Working Group (IBRWG) in ERCOT focuses on IBR-specific technical standards (ride-through, voltage, control) with no direct application to synchronous conventional hydropower or pumped-storage hydro, which are not inverter-based resources.",
     "meeting_screened_at": "2026-12-02 09:43:40",
@@ -1686,7 +1686,7 @@
         "filename": "20261215-agenda.pdf",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/rmc/2026/20261215/20261215-agenda.pdf",
         "member_url": null,
-        "posted_date": "2026-12-07",
+        "posted_date": "2026-12-08",
         "hydro_relevant": false,
         "hydro_relevance_reason": "This is a Risk Management Committee agenda with no substantive discussion of market-design mechanisms; it lists administrative items (antitrust, code of conduct, meeting logistics) and four agenda topics (State Default Service Provider auctions/credit visibility, minimum capitalization thresholds, interconnection security requirements, and generation-interconnection-charge securitization) none of which bear on hydro or PSH revenue streams, compliance obligations, or strategic options in a material way.",
         "screened_at": "2026-12-05 20:14:25",
@@ -1754,7 +1754,7 @@
         "filename": "20261215-agenda-doc.docx",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/rmc/2026/20261215/20261215-agenda-doc.docx",
         "member_url": null,
-        "posted_date": "2026-12-07",
+        "posted_date": "2026-12-08",
         "hydro_relevant": false,
         "hydro_relevance_reason": "This document is an agenda and administrative announcement for a PJM Risk Management Committee meeting; it contains no substantive proposals, rule changes, or discussions touching hydro or PSH revenue formation, compliance obligations, or strategic options.",
         "screened_at": "2026-12-05 20:14:28",
@@ -2589,6 +2589,32 @@
         ],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "report",
+        "title": "Item 06 \u2013 Annual Member Recertification Update",
+        "filename": "20261215-item-06---annual-member-recertification-update.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/rmc/2026/20261215/20261215-item-06---annual-member-recertification-update.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This document addresses administrative member-certification and form-submission procedures in PJM's membership management, with no bearing on market design, revenue mechanisms, compliance obligations for hydro operators, or strategic options for resource deployment.",
+        "screened_at": "2026-12-08 23:14:34",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Michelle Souder",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": "Membershipforms@pjm.com"
+          }
+        ]
       }
     ],
     "meeting_hydro_effective": true,
@@ -2624,9 +2650,160 @@
     "meeting_hydro_reason": "The Installed Capacity Working Group addresses capacity market design, accreditation rules (ELCC/UCAP), and performance mechanisms that directly affect hydro and PSH revenue, pricing, and participation in NYISO's capacity market.",
     "meeting_screened_at": "2026-11-29 20:31:57",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "other",
+        "title": "6 Demand Curve Reset (DCR) Process and Methodology Improvements",
+        "filename": "DCR%20P&MI%20-%2012152026%20ICAPWG%20FINAL.pdf",
+        "url": "https://www.nyiso.com/documents/20142/59938474/DCR%20P&MI%20-%2012152026%20ICAPWG%20FINAL.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "NYISO is redesigning its installed capacity (ICAP) demand curve\u2014the mechanism that sets prices for all capacity resources, including conventional hydro and pumped storage\u2014affecting revenue signals, accreditation, and strategic positioning in the capacity market.",
+        "screened_at": "2026-12-08 23:14:47",
+        "ai_summary": "NYISO proposes comprehensive reforms to its ICAP demand-curve methodology effective 2029\u20132033, restructuring the curve from a single slope to a kinked design with four segments. Key changes: maximum clearing price set at 125% of gross peaking-plant CONE (cost of new entry); maximum clearing price MW at 60% of minimum requirement for NYCA and NYC, 50% for Long Island and G-J Locality; level of excess (LOE) calculated as the greater of 4-year average higher-demand impact or retained-generation quantity, bounded between proxy-unit size and largest supply contingency; inflection point at 40% of net CONE; zero crossing point raised to 112% (NYCA, unchanged), 115% (G-J), 121% (NYC), 127% (LI). Tariff revisions also require annual updates to cost-of-debt, risk-free rate, and tax-rate financial parameters, and expand residual-value assessment. Stakeholder approval targeted for BIC/MC January 2027, with FERC filing expected late Q1/early Q2 2027.",
+        "hydro_read_through": "The document does not name hydro or pumped storage. Conventional hydro and PSH are accredited and paid through NYISO's installed capacity market; this demand-curve reform directly reshapes the price signals and accreditation framework they face. The kinked structure and elevated zero crossing point for NYC and LI affect how much seasonal capacity revenue hydro and PSH plants can earn when surplus capacity exists; the LOE formula linking to 'retained generation' and 'higher demand' could influence whether a hydro plant is called upon for reliability retention or left to earn margin-based capacity revenue. Annual updates to WACC parameters will change the CONE baseline annually rather than on the four-year reset cycle alone, increasing the frequency of price-signal adjustments. PSH and conventional hydro owners should monitor the January 2027 vote and understand whether the kinked structure and new LOE formula improve revenue stability or introduce new volatility in their accreditation and clearing prices.",
+        "source_names_hydro": false,
+        "topics": [
+          "capacity-ra",
+          "price-formation"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "Maximum clearing price set at 125% of gross CONE for 2029\u20132033 DCR",
+            "quote": "For the 2029-2033 DCR, the NYISO proposes that the maximum clearing price for each capacity region be set at 125% of seasonal gross CONE.",
+            "verified": true
+          },
+          {
+            "claim": "Maximum clearing price MW at 60% minimum requirement NYCA/NYC, 50% LI/G-J",
+            "quote": "For the 2029-2033 DCR, the NYISO proposes that the maximum clearing price MW be set at 60% of the applicable minimum requirement for NYCA and NYC and 50% in LI and the G-J Locality.",
+            "verified": false
+          },
+          {
+            "claim": "Inflection point price at 40% of net CONE",
+            "quote": "Mathematically, this relationship produces an inflection point price of 40% of the net CONE.",
+            "verified": true
+          },
+          {
+            "claim": "Zero crossing point values: NYCA 112%, G-J 115%, NYC 121%, LI 127%",
+            "quote": "NYCA 112% (floored at current ZCP); G-J 115%; NYC 121%; LI 127%",
+            "verified": false
+          },
+          {
+            "claim": "Stakeholder approval targeted for January 2027 BIC/MC meeting",
+            "quote": "Targeting to seek stakeholder approval of the proposal at BIC and MC in January 2027.",
+            "verified": true
+          },
+          {
+            "claim": "FERC filing expected late Q1/early Q2 2027",
+            "quote": "Intended to facilitate a late Q1/early Q2 2027 filing to FERC of any proposed tariff revisions approved by stakeholders and the NYISO Board of Directors",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Michael Ferrari",
+            "entity": "NYISO",
+            "role": "author | presenter",
+            "email": "mferrari@nyiso.com"
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "6a MST 5.11 redline",
+        "filename": "MST%205.11%20-%20DCRPMI%20Redline%20v1.pdf",
+        "url": "https://www.nyiso.com/documents/20142/59938474/MST%205.11%20-%20DCRPMI%20Redline%20v1.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "NYISO tariff redline on LSE capacity obligations and locational minimum requirements directly affects how capacity is accredited and priced for all resources serving load within the market, including hydro resources participating in ICAP supply, and sets ICAP Demand Curve parameters and resource-accreditation mechanics applicable to hydro.",
+        "screened_at": "2026-12-08 23:15:04",
+        "ai_summary": "This is a tariff redline (Section 5.11, MST 5.11) governing Load-Serving Entity (LSE) procurement obligations and the ISO's allocation of the NYCA Minimum Unforced Capacity Requirement. The document establishes the framework for determining LSE unforced-capacity obligations by commodity period (pre-2027-2028 uses annual capability year; starting 2027-2028, the ISO allocates by capability period\u2014Summer, Winter, etc.), how locational requirements are set via cost-minimization and loss-of-load-expectation constraints (capped at 0.1 days per year), and rules for \"Triggering Resources\" (new entrants whose capacity availability triggers dual ICAP-parameter scenarios). For triggering resources included in the IRM study, the ISO develops two parameter sets: one including the resource (Case 1A) and one with it removed (Case 1B); the applicable set is determined by the triggering resource's notice of intent to commence ICAP participation. For triggering resources not in the IRM study, Case 2A excludes the resource and Case 2B includes it. The triggering resource must complete trial operation before providing notice of intent; notice for May obligation periods is due by the first business day two months prior (March 1); notice for other periods is due by the 10th calendar day two months prior. If a triggering resource does not provide notice by August 10 for a period before November, winter-capability parameters will not reflect the resource's availability.",
+        "hydro_read_through": "The document does not name hydro or hydroelectric resources; however, Section 5.11 governs the ICAP-obligation allocation and accreditation framework that applies to all resources supplying capacity into NYISO, including conventional and run-of-river hydro facilities. The shift to capability-period-based allocation starting in 2027-2028 means seasonal ICAP obligations and accreditation factors (which determine how much unforced capacity hydro is credited for supplying) will be reset each summer and winter rather than annually, increasing administrative frequency but potentially allowing more granular seasonal pricing of hydro's capacity. The \"Triggering Resource\" dual-parameter logic (Cases 1A/1B or 2A/2B) means that if a large new resource enters NYCA, the ISO will run two versions of the locational requirements and ICAP demand curves\u2014one baseline and one with the new resource\u2014and switch between them based on that resource's commercial timing; this affects the capacity-price signals and locational scarcity rents that existing hydro receives, since the demand curve and locational minima will pivot if a triggering resource delays or accelerates. Hydro operators should monitor when new resources approach trial-operation completion and their notice deadlines (August 10 is the critical early-warning date for winter parameters), because those timing decisions reshape the ICAP auction environment for the balance of the capability year.",
+        "source_names_hydro": false,
+        "topics": [
+          "capacity-ra",
+          "ops-compliance"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "Starting with the 2027-2028 Capability Year, the ISO shall allocate the applicable NYCA Minimum Unforced Capacity Requirement among all LSEs prior to the beginning of each Capability Period.",
+            "quote": "Starting with the 2027-2028 Capability Year, subject to Section 5.11.7 of this ISO Services Tariff, the ISO shall allocate the applicable NYCA Minimum Unforced Capacity Requirement among all LSEs serving Load in the NYCA prior to the beginning of each Capability Period.",
+            "verified": true
+          },
+          {
+            "claim": "Locational Minimum Installed Capacity Requirements are determined to maintain a loss of load expectation of no more than 0.1 days per year.",
+            "quote": "to maintain the loss of load expectation of no more than 0.1 days per year",
+            "verified": true
+          },
+          {
+            "claim": "To commence participation in the ICAP market for the first Obligation Procurement Period of a Capability Period (May or November), a Triggering Resource must submit notice by the first business day of the month that is two months prior to the start of such Obligation Procurement Period.",
+            "quote": "To commence participation in the ICAP market for the first Obligation Procurement Period of a Capability Period (i.e., May or November), a Triggering Resource must successfully complete Trial Operation and submit the required notice of intent to commence ICAP market participation for such Obligation Procurement Period by the first business day of the month that is two months prior to the start of such Obligation Procurement Period.",
+            "verified": false
+          },
+          {
+            "claim": "If a triggering resource does not provide notice by August 10 for an Obligation Procurement Period prior to the November period, winter-capability ICAP parameters will not reflect the resource's availability.",
+            "quote": "if, in accordance with this Section 5.11.7.3, the Triggering Resource does not provide the required notice of intent to commence ICAP market participation on or before August 10 designating its intent to commence ICAP market participation for an Obligation Procurement Period prior to the November Obligation Procurement Period of such Capability Year, the ISO will not implement ICAP market parameters determined using Case1A (as defined in Section 5.11.7.1 of this ISO Services Tariff) or Case 2B (as defined in Section 5.11.7.2 of this ISO Services Tariff), as applicable, for the Winter Capability Period of such Capability Year.",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "6b MST 5.14 redline",
+        "filename": "MST%205.14%20-%20DCRPMI%20Redline%20v6.pdf",
+        "url": "https://www.nyiso.com/documents/20142/59938474/MST%205.14%20-%20DCRPMI%20Redline%20v6.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "NYISO tariff redline establishing the ICAP Spot Market Auction demand curves, pricing parameters, and deficiency charge mechanics that directly determine capacity-accreditation revenue for all Installed Capacity Suppliers, including hydroelectric generators offering Unforced Capacity.",
+        "screened_at": "2026-12-08 23:15:18",
+        "ai_summary": "This is a tariff redline (Section 5.14) governing NYISO's Installed Capacity (ICAP) Spot Market Auction and supplier deficiency provisions. The document establishes ICAP Demand Curves for the 2024\u20132025 through 2028\u20132029 Capability Years, with specific curves posted or to be posted by November 30 of each prior calendar year for NYCA, G-J Locality, New York City, and Long Island zones. For example, the 2025\u20132026 Summer curve for NYCA is Max @ $21.69, $5.72 @ 100%, $0.00 @ 112% ($/kW-month of ICAP). For the 2026\u20132027 Winter Capability Period, separate curves apply: NYCA Max @ $14.16, $4.13 @ 100%, $0.00 @ 112%. The redline also establishes a four-year periodic review process (beginning with 2029\u20132030) to reset demand-curve methodology, peaking-plant cost assumptions, residual value treatment, and zero-crossing points. Interim Service Providers required to maintain operation must offer all Unforced Capacity at $0.00/kW-month. Installed Capacity Suppliers with shortfalls face deficiency charges of 1.5 times the applicable Market-Clearing Price. No explicit vote or comment deadline is stated in the excerpts provided.",
+        "hydro_read_through": "The document does not name hydroelectric or pumped-storage generators; however, Installed Capacity Suppliers subject to these rules include conventional hydro plants and PSH facilities, which participate in the ICAP auction to monetize their capacity. The ICAP Demand Curves and their periodic reset directly determine the offer prices and deficiency penalties that affect hydro revenue. Because the new periodic-review framework (starting 2029\u20132030) introduces residual-value accounting, explicit consideration of reliability-driven retention levels, and demand-forecast peaks into the net-cost-of-entry calculation, the resulting curves will reflect materially different scarcity pricing than the current 1.5\u00d7 peaking-plant-cost cap. For hydro owners, this reshapes the range of clearing prices in tight months and alters the incentive to certify capacity in advance. Additionally, the Interim Service Provider $0.00/kW-month offer requirement may constrain revenue for units subject to reliability contracts.",
+        "source_names_hydro": false,
+        "topics": [
+          "capacity-ra"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "2025\u20132026 Summer NYCA ICAP Demand Curve: Max @ $21.69, $5.72 @ 100%, $0.00 @ 112%",
+            "quote": "2025-2026 Summer Max @ $21.69 $5.72 @ 100% $0.00 @ 112%",
+            "verified": false
+          },
+          {
+            "claim": "2026\u20132027 Winter Capability Period NYCA curve: Max @ $14.16, $4.13 @ 100%, $0.00 @ 112%",
+            "quote": "ICAP Demand Curve 2026-2027 Winter Capability Period NYCA Max @ $14.16 $4.13 @ 100% $0.00 @ 112%",
+            "verified": true
+          },
+          {
+            "claim": "Interim Service Providers required to offer all Unforced Capacity at $0.00/kW-month",
+            "quote": "Interim Service Providers that are required to keep their generating unit(s) in service must offer at $0.00/kW-month all of their Unforced Capacity into each ICAP Spot Market Auction",
+            "verified": true
+          },
+          {
+            "claim": "Deficiency charge of 1.5 times Market-Clearing Price for Installed Capacity Suppliers with shortfalls",
+            "quote": "the ISO shall, to the extent the ISO is aware of the shortfall, prospectively purchase Unforced Capacity on behalf of that Installed Capacity Supplier",
+            "verified": true
+          },
+          {
+            "claim": "Demand curves to be posted by November 30 for each applicable Capability Year",
+            "quote": "To be posted on the ISO website on or before 11/30/2025",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": true,
-    "meeting_hydro_basis": "meeting_screen"
+    "meeting_hydro_basis": "both"
   },
   {
     "title": "Market Issues Working Group",
@@ -2743,7 +2920,27 @@
     "meeting_hydro_reason": "CTP Planning (Competitive Transmission Plan) is a process-and-governance matter concerning ERCOT's transmission planning procedures and stakeholder participation, with no bearing on market design, pricing, ancillary services, capacity accreditation, or storage participation that would affect hydro revenue or compliance.",
     "meeting_screened_at": "2026-11-29 20:32:09",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Workshop 5a - CTP Planning focused Agenda 2026-12-15",
+        "filename": null,
+        "url": "https://www.ercot.com/calendar/12152026-Workshop-5a-_-CTP#agenda",
+        "member_url": null,
+        "posted_date": null,
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This is a meeting agenda with no substantive content on market design, pricing, ancillary services, capacity accreditation, storage participation, interconnection rules, transmission planning, resource adequacy, or any other mechanism affecting hydro or PSH revenue, obligations, or strategic options.",
+        "screened_at": "2026-12-08 23:15:21",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": false,
     "meeting_hydro_basis": null
   },
@@ -2781,6 +2978,23 @@
         "stakeholders": []
       }
     ],
+    "meeting_hydro_effective": false,
+    "meeting_hydro_basis": null
+  },
+  {
+    "title": "Release User Group Forum",
+    "date": "2026-12-15",
+    "time": "10:00 AM - 11:00 AM PT",
+    "rto": "CAISO",
+    "committee": "Release User Group (RUG)",
+    "source_url": "https://www.caiso.com/meetings-events/meetings",
+    "detail_url": "https://www.caiso.com/meetings-events/calendar/release-user-group-forum-dec-15-2026-1000-am",
+    "materials_url": "https://www.caiso.com/meetings-events/topics/release-users-group-rug",
+    "meeting_hydro_relevant": false,
+    "meeting_hydro_reason": "The Release User Group Forum is a technical IT governance body focused on CAISO software release processes, testing, and deployment mechanics\u2014not a market-design committee and therefore outside the scope of revenue, obligations, or strategic options affecting hydropower operations.",
+    "meeting_screened_at": "2026-12-08 23:14:16",
+    "issues": [],
+    "documents": [],
     "meeting_hydro_effective": false,
     "meeting_hydro_basis": null
   },
@@ -3297,6 +3511,32 @@
             "email": null
           }
         ]
+      },
+      {
+        "type": "report",
+        "title": "4. ERCOT_IT_Report_2026_Dec_TDTMS_v2",
+        "filename": "ERCOT_IT_Report_2026_Dec_TDTMS_v2.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/08/ERCOT_IT_Report_2026_Dec_TDTMS_v2.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This is a routine IT systems report on MarkeTrak and retail-market application availability, SLA performance metrics, and planned system refreshes \u2014 IT and administrative content with no connection to market design, revenue mechanisms, compliance obligations, or strategic options affecting hydropower or storage resources.",
+        "screened_at": "2026-12-08 23:15:26",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Vikram Gupta",
+            "entity": "ERCOT",
+            "role": "presenter",
+            "email": null
+          }
+        ]
       }
     ],
     "meeting_hydro_effective": false,
@@ -3423,6 +3663,32 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "report",
+        "title": "Flight Testing Update to TXSET-LP20261214-",
+        "filename": "Flight-Testing-Update-to-TXSET-LP20261214-.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/08/Flight-Testing-Update-to-TXSET-LP20261214-.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This document describes internal ERCOT administrative procedures for electronic transaction system flight testing and participant application deadlines\u2014routine IT operations and settlement-system mechanics unrelated to any hydro revenue stream, compliance obligation, or strategic market-design option.",
+        "screened_at": "2026-12-08 23:15:24",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Paul Yockey",
+            "entity": "ERCOT",
+            "role": "presenter",
+            "email": null
+          }
+        ]
       }
     ],
     "meeting_hydro_effective": false,
@@ -3436,14 +3702,454 @@
     "committee": "IPSAC - NY/NE",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/committees-and-groups/meeting-center.aspx",
-    "meeting_hydro_relevant": false,
-    "meeting_hydro_reason": "IPSAC-NY/NE (Interconnection Process Subcommittee for New York/New England) focuses on interconnection queue administration and procedural mechanics rather than market-design substantive issues affecting hydro revenue, compliance obligations, or strategic options in real-time energy and ancillary-service pricing, capacity accreditation, or storage participation.",
-    "meeting_screened_at": "2026-11-25 22:00:25",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={7A1ED19B-1DD9-4893-8DA4-2FBD77845CC5}",
+    "meeting_hydro_relevant": true,
+    "meeting_hydro_reason": "Queue interconnection studies, FERC Order 1920 planning coordination, and ISO/RTO planning processes directly affect transmission expansion and deliverability for hydro resources across the Northeast, while the multi-RTO coordination protocol addresses market seams relevant to hydro participation in NYISO and PJM.",
+    "meeting_screened_at": "2026-12-08 23:14:18",
     "issues": [],
-    "documents": [],
-    "meeting_hydro_effective": false,
-    "meeting_hydro_basis": null
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Agenda And Administrative Items",
+        "filename": "agenda-and-administrative-items.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/agenda-and-administrative-items.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This document is a procedural agenda and administrative guide for an interregional transmission-planning coordination meeting; it contains no substantive provisions on hydro revenue, operational obligations, or strategic options.",
+        "screened_at": "2026-12-08 23:15:36",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Stojan Nikolov",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "report",
+        "title": "Item 021 \u2013 PJM Planning And Market Efficiency Updates",
+        "filename": "item-021--pjm-planning-and-market-efficiency-updates.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/item-021--pjm-planning-and-market-efficiency-updates.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "PJM's 2026 RTEP and Market Efficiency planning processes set transmission expansion and congestion-relief priorities that directly affect the deliverability and revenue potential of existing generation, including dispatchable resources such as conventional hydropower and pumped-storage facilities located in or exporting through the PJM footprint.",
+        "screened_at": "2026-12-08 23:15:54",
+        "ai_summary": "PJM issued its 2026 Regional Transmission Expansion Plan (RTEP) Process update covering reliability planning, transmission-expansion proposal windows, and long-term market-efficiency studies. The 2026 Reliability Proposal Window 1 (open July 20\u2013October 12, 2026) received 72 proposals from 14 entities (54 greenfield, 18 upgrades) with combined cost estimate of $66.3B to address 2031 and 2034 reliability violations. Violations identified include ComEd zone load growth of approximately 2.7 GW causing overloads on 138 kV and 345 kV facilities, Mid-Atlantic south-to-Northeast flows driving PECO 230 kV overloads and EMAAC LDA margin failures, and northeast PENELEC area violations near the NYISO border (deferred to separate NYISO coordination process). The 2026/27 Market Efficiency cycle, with base case posted November 2, 2026, identified 26 constraints with simulated congestion >$1M and binding hours >25 in both 2031 and 2034 models; 10 of these overlap with 2026W1 reliability violations. Major preliminary congestion clusters appear in PJM West (15 constraints), MAAC (4), and DOM (6). Window 1 evaluation is expected complete by mid-December 2026, with TEAC review and Board approval scheduled for Q1 2027. The Long Term Proposal Window for Market Efficiency is set to open Q1 2027.",
+        "hydro_read_through": "This document does not mention hydropower or pumped-storage resources directly. However, the RTEP and Market Efficiency planning processes determine which transmission corridors will be expanded or relieved, which directly shapes the locational scarcity and congestion-driven revenue opportunities available to dispatchable generation (including hydro) in constrained areas. Load growth of 2.7 GW in ComEd and similar patterns in MAAC and DOM zones suggest rising system scarcity; transmission constraints binding in multiple study years indicate that existing generation in those zones\u2014if able to deliver\u2014will capture higher locational energy and ancillary-services value. For hydro and PSH resources in or capable of serving the Mid-Atlantic and Northeast corridors, the preliminary congestion patterns (especially Peach Bottom transformer constraint >$50M in 2034, AP South Interface >$50M in both years, and multiple $10M\u2013$50M constraints) define the market value of their energy and ramping services. The specific transmission solutions selected in the Window 1 evaluation and Long Term window will determine whether resource-specific transmission barriers persist or are removed.",
+        "source_names_hydro": false,
+        "topics": [
+          "transmission",
+          "load-growth",
+          "capacity-ra"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "2026 Reliability Proposal Window 1 opened July 20th, 2026 and closed October 12th, 2026 (85-day window)",
+            "quote": "Window opened on July 20th, 2026 \u2022 \u2022 Updated Window 1 files/results and window problem statement were reposted on August 21st to reflect ComEd load forecast update \u2013Window closed on October 12th, 2026 (85-day window)",
+            "verified": true
+          },
+          {
+            "claim": "72 Proposals from 14 entities (6 non-incumbent and 8 incumbent) with combined cost estimate $66.3B",
+            "quote": "72 Proposals from 14 entities (6 non-incumbent and 8 incumbent) \u00a7 \u2013 54 Greenfield Proposals \u00a7 \u2013 18 Upgrade Proposals - Proposal Cost Estimate: Approximate range from $0.7M to $4.5B; total combine window cost $66.3B",
+            "verified": true
+          },
+          {
+            "claim": "ComEd zone load in the 2031 case has increased by approximately 2.7 GW",
+            "quote": "ComEd zone load in the 2031 case has increased by approximately 2.7 GW resulting in an overload on several ComEd 138kV and 345 kV facilities.",
+            "verified": true
+          },
+          {
+            "claim": "Window 1 evaluation expected complete by mid-December 2026",
+            "quote": "The evaluation for the Window 1 proposed projects is in progress and is expected to be completed by the mid of December 2026.",
+            "verified": true
+          },
+          {
+            "claim": "Board approvals in 1st Quarter of 2027",
+            "quote": "Board approvals in 1st Quarter of 2027",
+            "verified": true
+          },
+          {
+            "claim": "Updated preliminary 2026/2027 ME Base Case posted November 2, 2026",
+            "quote": "PJM posted an updated preliminary 2026/2027 ME Base Case database (2031 & 2034 modeled years) on November 2, 2026.",
+            "verified": true
+          },
+          {
+            "claim": "26 constraints with congestion >$1M and binding hours >25 in both 2031 and 2034 preliminary simulations",
+            "quote": "26 constraints have congestion greater than $1M and binding hours greater than 25 in both 2031 and 2034 preliminary simulations.",
+            "verified": true
+          },
+          {
+            "claim": "AP South Interface shows >$50M simulated annual congestion in both 2031 and 2034",
+            "quote": "AP South Interface PJM >$50M >$50M Y",
+            "verified": true
+          },
+          {
+            "claim": "Peach Bottom #1 TR 500/230 kV shows $10M\u2013$50M in 2031 and >$50M in 2034",
+            "quote": "Peach Bottom #1 TR 500/230 kV PECO $10M - $50M >$50M Y",
+            "verified": true
+          },
+          {
+            "claim": "Long Term Proposal Window opens Q1 2027",
+            "quote": "Long Term Proposal Window Opens Q1 2027",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "David Schoon",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Nebiat Tesfa",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Nicolae Dumitriu",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "Item 022 \u2013 Iso Ne Regional Planning Needs And Solutions",
+        "filename": "item-022---iso-ne-regional-planning-needs-and-solutions.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/item-022---iso-ne-regional-planning-needs-and-solutions.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Regional transmission-planning presentation addresses constraint relief and long-term transmission expansion (TIDE project targeting 3,200 MW Surowiec-South and 3,000 MW Maine-New Hampshire interface limits by 2032) that directly affects hydropower deliverability and interregional export capability, plus FERC Order 1920 compliance and storage-as-transmission participation model updates relevant to PSH strategic options.",
+        "screened_at": "2026-12-08 23:16:06",
+        "ai_summary": "ISO-NE presented its regional system planning update, including conclusion of a tri-RTO Loss of Source study that established new baseline constraints in PJM and NYISO areas. The preferred Longer-Term Transmission Solution (TIDE project) was selected in July 2026 and involves three new 345 kV lines in Maine and New Hampshire, eight 400 MVAR STATCOMs, and reconductoring, with planned in-service date of Q4 2032; the TIDE targets a Surowiec-South interface limit increase to at least 3,200 MW and Maine-New Hampshire interface limit increase to at least 3,000 MW by 2035. ISO-NE is pursuing FERC Order 1920 compliance with a filing deadline of June 14, 2027, and recently approved tariff changes for an Asset Condition Reviewer role (effective January 1, 2027) and conforming updates to storage-as-transmission participation (PP9). Planning Procedure updates include new requirements for generator cluster studies under FERC Order 2023 (PP5-6) and removal of obsolete language from interconnection procedures (PP10).",
+        "hydro_read_through": "Though this document does not name hydro or hydropower directly, regional transmission expansion and interface-limit relief directly support hydropower exports and interregional arbitrage value: the TIDE project's planned increase of Maine-New Hampshire and Surowiec-South interface limits by 2032 would enhance New England hydro's ability to reach load-centers and export markets outside the region, addressing a core strategic bottleneck. The Order 1920 compliance filing and conforming storage-as-transmission changes may alter how pumped storage facilities participate in transmission service provision and planning studies, affecting PSH bidding incentives and accreditation pathways.",
+        "source_names_hydro": false,
+        "topics": [
+          "transmission",
+          "storage",
+          "interconnection"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "TIDE project three new 345 kV lines in ME and NH with Q4 2032 in-service date",
+            "quote": "Three new 345 kV lines in ME and NH (one converted from 115 kV)...Planned in-service date of Q4 2032",
+            "verified": false
+          },
+          {
+            "claim": "Surowiec-South interface limit increase to at least 3,200 MW",
+            "quote": "Increase Surowiec-South interface limit to at least 3,200 MW",
+            "verified": true
+          },
+          {
+            "claim": "Maine-New Hampshire interface limit increase to at least 3,000 MW",
+            "quote": "Increase Maine-New Hampshire interface limit to at least 3,000 MW",
+            "verified": true
+          },
+          {
+            "claim": "FERC Order 1920 compliance filing deadline June 14, 2027",
+            "quote": "June 14, 2027 is set as the date for ISO-NE to make a compliance filing to meet all the requirements of Order 1920",
+            "verified": true
+          },
+          {
+            "claim": "Asset Condition Reviewer tariff changes effective January 1, 2027",
+            "quote": "Changes to the Transmission Operating Agreement (TOA) and ISO-NE's Transmission, Markets, and Services Tariff (Tariff), including the Open Access Transmission Tariff (OATT), to take on this new function were approved by FERC on October 16, 2026, effective January 1, 2027",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Dan Schwarting",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "report",
+        "title": "Item 023 \u2013 Nyiso Updates On Comprehensive System Planning Process",
+        "filename": "item-023---nyiso-updates-on-comprehensive-system-planning-process.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/item-023---nyiso-updates-on-comprehensive-system-planning-process.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Resource adequacy, transmission planning, and generation retirement assessments directly shape the economic value of dispatchable resources and affect hydro's investment and dispatch decisions in NYISO's footprint.",
+        "screened_at": "2026-12-08 23:16:22",
+        "ai_summary": "NYISO's 2026 Reliability Needs Assessment (RNA) identifies three statewide and regional reliability needs beginning 2032\u20132033: a statewide resource deficiency exceeding 1,850 MW by 2036, a New York City transmission-constrained deficiency of approximately 1,850 MW for 15 consecutive summer hours by 2036 (also 800 MW for 16 winter hours), and a Lower Hudson Valley transmission security need of approximately 1,950 MW by 2036. The RNA notes that solutions must provide reliable performance across seasonal conditions and that in-state transmission alone cannot resolve the statewide need. The 2026 Q3 Short-Term Assessment of Reliability (STAR), issued October 13, 2026, withdraws a prior Lower Hudson Valley solution solicitation following completion of the Corridor hydrogen pipeline Energy (CHPE) project, allowing Danskammer units 1\u20134 to proceed with deactivation on a mothball-outage basis starting August 1, 2026, with Interim Service Provider rate through December 31, 2026. NYISO's 2025\u20132044 System & Resource Outlook identifies demand growth outpacing resource additions, states that \"firm, dispatchable capacity remains essential in all futures,\" and recommends establishing viable paths for resources capable of providing operational flexibility as the generation mix evolves. The Local Transmission Owner Planning Process (LTPP) revisions to comply with FERC Order No. 1920 took effect September 15, 2026.",
+        "hydro_read_through": "The document does not name or reference hydropower or pumped storage. However, NYISO's identification of a statewide 1,850 MW+ resource deficiency by 2036 and explicit emphasis that \"firm, dispatchable capacity remains essential in all futures\" establishes growing scarcity and rising value for all existing dispatchable resources, including hydro. Hydro operators in NYISO should monitor both the near-term implications of aging thermal retirements (Danskammer, NYPA small plants) and the medium-term reliability gaps that may create sustained periods of high energy and capacity prices, and opportunities for ancillary-service revenue (voltage support, frequency response, ramp capability) if transmission constraints tighten as the RNA projects. The RNA's conclusion that in-state transmission alone cannot solve the statewide need raises questions about interregional imports and the value of hydro's ability to deliver firm output across seasonal conditions.",
+        "source_names_hydro": false,
+        "topics": [
+          "capacity-ra",
+          "transmission",
+          "load-growth"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "statewide resource deficiency exceeding 1,850 MW by 2036",
+            "quote": "The base case exceeds the state's resource adequacy criterion starting in 2033 with a deficiency of approximately 225 MW and gets worse through 2036 with a deficiency greater than 1,850 MW",
+            "verified": true
+          },
+          {
+            "claim": "New York City deficiency of approximately 1,850 MW for 15 consecutive summer hours by 2036 and 800 MW for 16 winter hours",
+            "quote": "New York City is deficient by approximately 400 MW for 7 hours in summer 2032, with the deficiency growing to approximately 1,850 MW for 15 consecutive hours during the peak demand day in summer 2036 \u00a7 The deficiency also is observed in the winter with a deficiency of approximately 800 MW for 16 consecutive hours in 2036",
+            "verified": true
+          },
+          {
+            "claim": "Lower Hudson Valley transmission security need of approximately 1,950 MW by 2036",
+            "quote": "The Lower Hudson Valley is deficient by approximately 130 MW for 2 hours in summer 2032, increasing to approximately 1,950 MW for 7 consecutive hours during the peak demand day in summer 2036",
+            "verified": true
+          },
+          {
+            "claim": "2026 Q3 STAR issued October 13, 2026",
+            "quote": "On October 13, 2026, the NYISO issued the 2026 Quarter 3 STAR report",
+            "verified": true
+          },
+          {
+            "claim": "Danskammer deactivation on mothball-outage basis starting August 1, 2026, with Interim Service Provider rate through December 31, 2026",
+            "quote": "Danskammer Energy, LLC revised its deactivation notice from Retire to a Mothball Outage. ... Interim Service Provider as identified in the 2026 Q1 and Q2 STARs with Interim Service Provider rate commencing August 1, 2026, and concluding December 31, 2026.",
+            "verified": false
+          },
+          {
+            "claim": "LTPP revisions to comply with FERC Order No. 1920 took effect September 15, 2026",
+            "quote": "Proposed revisions to LTPP to comply with FERC Order No. 1920 requirements went into effect on September 15, 2026 as per NYISO's compliance filing to meet FERC Order No. 1920 requirements",
+            "verified": true
+          },
+          {
+            "claim": "firm, dispatchable capacity remains essential in all futures",
+            "quote": "Firm, dispatchable capacity remains essential in all futures to serve demand and provide essential grid services.",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Laura Popa",
+            "entity": "NYISO",
+            "role": "author | presenter",
+            "email": null
+          },
+          {
+            "name": "Supriya Tawde",
+            "entity": "NYISO",
+            "role": "author | presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "Item 03 \u2013 Queue Interconnection Studies",
+        "filename": "item-03---queue-interconnection-studies.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/item-03---queue-interconnection-studies.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Interconnection queue projects at NYISO, ISO-NE, and PJM that have interregional effects affect deliverability, plant uprates, and market participation pathways for all generators including hydro, and the multi-RTO coordination structure matters to NHA members evaluating market choices.",
+        "screened_at": "2026-12-08 23:16:32",
+        "ai_summary": "PJM, ISO-NE, and NYISO staff presented an update on interconnection queue projects with potential interregional impacts across the three RTOs, coordinated through the Joint ISO/RTO Planning Committee. The presentation identified 19 NYISO generation projects (mostly battery storage and solar, with proposed in-service dates from Feb-27 to Nov-28) that may affect PJM or ISO-NE, 1 HVDC import project in ISO-NE, and multiple PJM generation and transmission projects requiring joint study. Cluster Study 2024 final-decision results are available; Cluster Study 2026 application window closed 9/14/26, with an estimated Cluster Study Report to stakeholders planned for Q2 2028. The document notes that interconnection queue details are publicly available at each RTO's website.",
+        "hydro_read_through": "This document does not mention hydropower directly. It illustrates the multi-RTO coordination structure and timelines governing interconnection of new resources across the Northeast\u2014a governance structure that affects all generation, including conventional hydro uprates and any new hydro or pumped-storage projects seeking interconnection at the NYISO/ISO-NE/PJM seams. The visibility of storage projects (batteries dominating the NYISO queue) and the multi-year study cycles (Cluster 2026 study results not expected until Q2 2028) show the procedural and competitive environment that hydro owners face for new interconnections and deliverability improvements.",
+        "source_names_hydro": false,
+        "topics": [
+          "interconnection",
+          "transmission",
+          "storage"
+        ],
+        "directness": "reference",
+        "evidence": [
+          {
+            "claim": "NYISO Cluster Study 2026 application window 7/31/26-9/14/26; Cluster Study Report estimated Q2 2028",
+            "quote": "Application Window 7/31/26-9/14/26\n \u2013 Customer Engagement Window started 9/15, will end the Business Day after the completion of Cluster Study 2024\nFinal Decision Period including Security Posting.\n\u2013 Potential External Affected still being identified\n\u2013 Estimated to present Cluster Study Report to Stakeholders in Q2 2028",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Stojan Nikolov",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Supriya Tawde",
+            "entity": "NYISO",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Mojtaba Hoshmand",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "Item 04 \u2013 FERC Order 1920 Planning Coordination Protocol Changes",
+        "filename": "item-04---ferc-order-1920-planning-coordination-protocol-changes.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/item-04---ferc-order-1920-planning-coordination-protocol-changes.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "FERC Order 1920 transmission planning coordination rules will affect interregional transmission projects that may change deliverability and transmission-dependent pricing for hydro resources in the Northeast, and the June 14, 2027 compliance deadline triggers immediate stakeholder input across ISO-NE, NYISO, and PJM.",
+        "screened_at": "2026-12-08 23:16:41",
+        "ai_summary": "FERC Order No. 1920 mandates that ISO-NE, NYISO, and PJM establish a formal interregional transmission planning coordination process to identify and jointly evaluate transmission projects that cross regional boundaries and may address Long-Term Transmission Needs more efficiently or cost-effectively than separate regional projects. The three RTOs have agreed on updates to the Northeastern ISO/RTO Planning Coordination Protocol, including requirements to exchange planning data at least annually, maintain a website with coordination information, establish a Joint ISO/RTO Planning Committee and Interregional Planning Stakeholder Advisory Committee, and develop a Northeastern Coordinated System Plan. The compliance filing is due June 14, 2027, with protocol effective date to be determined. Comments and questions must be submitted to each ISO/RTO by December 31, 2026.",
+        "hydro_read_through": "The document does not mention hydropower or storage resources. However, interregional transmission coordination directly affects deliverability and cost allocation for hydro exports and imports across the Northeast, particularly for resources serving multiple control areas or selling into neighboring regions. Changes to how interregional projects are evaluated and prioritized will influence both the transmission revenues available to hydro operators and their exposure to cost allocation in projects that cross regional boundaries.",
+        "source_names_hydro": false,
+        "topics": [
+          "transmission",
+          "seams-governance"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "June 14, 2027 compliance filing deadline",
+            "quote": "The interregional compliance filings are now due on June 14, 2027",
+            "verified": true
+          },
+          {
+            "claim": "December 31, 2026 stakeholder comment deadline",
+            "quote": "Any questions and comments should be submitted to each ISO/RTO by December 31, 2026.",
+            "verified": true
+          },
+          {
+            "claim": "Annual data exchange requirement",
+            "quote": "Exchange planning data and information at least annually",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "ISO-NE contact",
+            "entity": "ISO-NE",
+            "role": "contact",
+            "email": "PACMatters@iso-ne.com"
+          },
+          {
+            "name": "Stojan Nikolov",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "NYISO contact",
+            "entity": "NYISO",
+            "role": "contact",
+            "email": "stakeholder_services@nyiso.com"
+          },
+          {
+            "name": "PJM contact",
+            "entity": "PJM",
+            "role": "contact",
+            "email": "inter.regional.planning.team@pjm.com"
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "Northeastern Iso Rto Planning Coordination Protocol Redlines Draft",
+        "filename": "northeastern-iso-rto-planning-coordination-protocol-redlines-draft.doc",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/stakeholder-meetings/ipsac/2026/20261211-ny-ne/northeastern-iso-rto-planning-coordination-protocol-redlines-draft.doc",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "This document establishes the interregional transmission planning and coordination framework among PJM, NYISO, and ISO-NE\u2014RTOs that collectively manage the largest hydropower-bearing markets in the Northeast. Hydro owners' transmission-dependent revenues, their participation in interconnection queues, and their strategic positioning in multiregional markets depend directly on how these RTOs coordinate load growth, transmission expansion, and interregional transmission-project evaluation under FERC Order 1000 and 1920.",
+        "screened_at": "2026-12-08 23:16:56",
+        "ai_summary": "The Northeastern ISO/RTO Planning Coordination Protocol, executed July 13, 2015, establishes governance and procedures for PJM, NYISO, and ISO-NE (and participation by Ontario's IESO, Hydro-Quebec, and New Brunswick Power) to coordinate interregional system planning, data exchange, interconnection-queue studies, long-term firm transmission service studies, periodic interregional assessments, and identification of potential interregional transmission projects that may meet regional needs more efficiently or cost-effectively than separate regional solutions. The protocol establishes a Joint ISO/RTO Planning Committee (JIPC) to undertake these activities and an Interregional Planning Stakeholder Advisory Committee (IPSAC) composed of advisory committees, market participants, governmental agencies, and regional reliability councils to review and provide input. Data and information exchange occurs on an annual basis aligned with each party's planning cycle, with confidentiality governed by FERC's Critical Energy Infrastructure Information (CEII) guidelines. The protocol addresses cost allocation for interregional transmission projects according to separate bilateral agreements among the RTOs and requires posting of long-term transmission needs, proposed interregional projects, cost-benefit analyses, and selected projects on respective regional websites.",
+        "hydro_read_through": "Hydro owners in the Northeast operate under transmission constraints and deliverability rules set by three separate but coordinated RTOs. This protocol determines how interconnection requests, transmission service requests, and new transmission projects that might unlock or restrict hydro export paths or capacity are studied and approved across regional boundaries. The annual JIPC review and FERC Order 1000/1920 interregional transmission project identification process directly shape which transmission expansions (or non-expansions) will be available to move hydro energy from generation sites to load, and the protocol's data-harmonization procedures and cost-allocation rules determine how the investment burden is shared and therefore which projects get approved. Load-growth and resource-adequacy studies flowing through IPSAC will inform whether scarcity is building regionally, which raises the value of existing hydro flexibility and ramping services.",
+        "source_names_hydro": true,
+        "topics": [
+          "transmission",
+          "interconnection",
+          "seams-governance"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "Protocol effective date and signatory RTOs",
+            "quote": "WHEREFORE, this amended and restated Protocol is executed as of [Insert Date] July 13, 2015, which is the effective date of the Protocol... ISO NEW ENGLAND INC.... NEW YORK INDEPENDENT SYSTEM OPERATOR, INC.... PJM INTERCONNECTION, L.L.C.",
+            "verified": false
+          },
+          {
+            "claim": "JIPC annual review schedule for interregional transmission projects",
+            "quote": "On an annual basis, or at the request of any of the Parties, the JIPC will proactively review regional needs and solutions identified in regional planning processes of the Parties",
+            "verified": true
+          },
+          {
+            "claim": "Data and information exchange on annual basis aligned with regional planning cycles",
+            "quote": "The data and information described in this Protocol shall be exchanged on an annual basis, recognizing the varying planning cycles of the respective regions.",
+            "verified": true
+          },
+          {
+            "claim": "IPSAC meets at least semi-annually and at other specified times",
+            "quote": "Meeting, and holding joint meetings, with the Interregional Planning Stakeholder Advisory Committee (IPSAC), on at least a semi-annual basis to review and coordinate system planning activities",
+            "verified": false
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Gordon Van Welie",
+            "entity": "ISO New England Inc.",
+            "role": "signatory",
+            "email": null
+          },
+          {
+            "name": "Vamsi Chadalavada",
+            "entity": "ISO New England Inc.",
+            "role": "signatory",
+            "email": null
+          },
+          {
+            "name": "Richard Dewey",
+            "entity": "New York Independent System Operator, Inc.",
+            "role": "signatory",
+            "email": null
+          },
+          {
+            "name": "Stephen G. Whitley",
+            "entity": "New York Independent System Operator, Inc.",
+            "role": "signatory",
+            "email": null
+          },
+          {
+            "name": "David E. Mills",
+            "entity": "PJM Interconnection, L.L.C.",
+            "role": "signatory",
+            "email": null
+          },
+          {
+            "name": "W. Terry Boston",
+            "entity": "PJM Interconnection, L.L.C.",
+            "role": "signatory",
+            "email": null
+          }
+        ]
+      }
+    ],
+    "meeting_hydro_effective": true,
+    "meeting_hydro_basis": "both"
   },
   {
     "title": "SRRTEP-W Meeting",
@@ -3776,6 +4482,44 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "presentation",
+        "title": "Item 12 \u2013 2027 Firstenergy Local Planning Assumptions Presentation",
+        "filename": "20261211-item-12---2027-firstenergy-local-planning-assumptions-presentation.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-w/2026/20261211/20261211-item-12---2027-firstenergy-local-planning-assumptions-presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This is a FirstEnergy transmission-planning presentation on asset-condition assessment, end-of-life methodologies, and supplemental project categorization\u2014pure transmission operational/engineering content with no bearing on hydropower revenue streams, compliance obligations, or strategic options.",
+        "screened_at": "2026-12-08 23:16:59",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "presentation",
+        "title": "Item 15 \u2013 Atsi Supplemental Projects Presentation",
+        "filename": "20261211-item-15---atsi-supplemental-projects-presentation.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-w/2026/20261211/20261211-item-15---atsi-supplemental-projects-presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "FirstEnergy ATSI transmission-zone substation and line equipment replacement, retirement, and rebuilding projects do not touch hydro or PSH revenue streams, compliance obligations, or strategic options.",
+        "screened_at": "2026-12-08 23:17:02",
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -3807,33 +4551,211 @@
     "source_url": "https://www.iso-ne.com/calendar",
     "detail_url": "https://www.iso-ne.com/calendar?eventId=160222",
     "materials_url": null,
-    "meeting_hydro_relevant": false,
-    "meeting_hydro_reason": "Load forecasting committee meetings address demand prediction and planning inputs rather than the revenue, compliance obligations, or strategic market-design mechanisms that affect hydropower and storage operators' participation.",
-    "meeting_screened_at": "2026-12-08 01:22:42",
+    "meeting_hydro_relevant": true,
+    "meeting_hydro_reason": "Load growth forecasting directly affects resource adequacy, transmission planning, and scarcity pricing signals that determine hydropower revenue and strategic value; large-load interconnection and electrification trends are explicitly relevant to hydro owners' strategic options.",
+    "meeting_screened_at": "2026-12-08 23:14:21",
     "issues": [],
     "documents": [
       {
         "type": "agenda",
-        "title": "2026-12-11 LFC Meeting Agenda",
+        "title": "2026-12-11 LFC A00 Meeting Agenda",
         "filename": "a00_121126_lfc_agenda.docx",
         "url": "https://www.iso-ne.com/static-assets/documents/100042/a00_121126_lfc_agenda.docx",
         "member_url": null,
         "posted_date": "2026-12-07",
-        "hydro_relevant": null,
-        "hydro_relevance_reason": null,
-        "screened_at": null,
-        "ai_summary": null,
-        "hydro_read_through": null,
-        "source_names_hydro": null,
-        "topics": [],
-        "directness": null,
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Load forecasting directly affects transmission adequacy, resource-adequacy planning, and scarcity-pricing signals that drive hydro revenue; forecasts for electrification (heating and transportation) represent strategic load-growth scenarios that alter hydro's market value and reliability obligation.",
+        "screened_at": "2026-12-08 23:15:33",
+        "ai_summary": "ISO-NE's Load Forecast Committee meeting agenda for December 11, 2026 covers presentation of draft 2027 forecasts for large loads, heating electrification, and transportation electrification. Presenters include ISO-NE staff Victoria Rojo (large loads), Jon Black and Matthew Keller (heating electrification), and Matthew Keller (transportation electrification). The agenda indicates review of methodology and forecast-update discussions but does not announce decisions, votes, or comment deadlines.",
+        "hydro_read_through": "This document does not mention hydro. However, the demand-side forecasts presented here feed into ISO-NE's resource-adequacy and transmission studies, which determine whether scarcity is growing and when capacity constraints bind \u2014 the conditions that drive peak pricing and the value of hydro's ability to ramp and sustain output during load-stressed periods. Electrification forecasts, in particular, project sustained load growth and peak-demand increases that signal longer-term scarcity and affect hydro owners' strategic investment and offering decisions.",
+        "source_names_hydro": false,
+        "topics": [
+          "load-growth",
+          "capacity-ra"
+        ],
+        "directness": "reference",
         "evidence": [],
         "issues": [],
-        "stakeholders": []
+        "stakeholders": [
+          {
+            "name": "Jon Black",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Matthew Keller",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Victoria Rojo",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "2026-12-11 LFC A02 Draft 2027 Large Loads Forecast",
+        "filename": "a02_12112026_lfc_2027_large_loads_draft_forecast_presentation.pdf",
+        "url": "https://www.iso-ne.com/static-assets/documents/100042/a02_12112026_lfc_2027_large_loads_draft_forecast_presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-07",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Load-growth forecasting directly affects hydro's strategic optionality: large-load interconnection and co-located load rules determine whether hydro owners can serve incremental demand behind-the-meter or capture scarcity rents from load-driven energy imbalances, and ISO-NE's derate methodology for data centers and other loads shapes the peak-demand and seasonal-energy outlooks that drive hydro's market value.",
+        "screened_at": "2026-12-08 23:17:14",
+        "ai_summary": "ISO-NE presented its draft 2027 large-load forecast for inclusion in the CELT 2027 resource-adequacy study. The forecast includes seven prospective projects (200 MW data center in NEMA, 84 MW heating electrification in NEMA, 57 MW commercial development in NEMA, 180 MW data center in SEMA, 30 MW industrial development in SEMA, 60 MW general electrification in CT, and 37.5 MW manufacturing in NH) totaling 648.5 MW nameplate, all currently in study phase rather than under construction. ISO-NE applies project-specific derate factors (60\u201390% base by milestone, with adjustments for project type, use-case specificity, infrastructure needs, and nameplate volatility) to estimate effective capacity; data centers receive an additional 70% utilization derate. Final project list and forecast will be shared at an upcoming LFC meeting after Q4 2026 TO survey data are reported.",
+        "hydro_read_through": "This document does not mention hydro directly. However, the scale and timing of large-load additions\u2014now explicitly tracked and derated in the peak-demand and seasonal-energy outlooks that drive resource-adequacy requirements\u2014affect hydro's revenue environment materially. Faster load growth (from data centers and electrification) increases the duration and depth of annual scarcity events, raising the value of hydro's energy and flexibility. Conversely, if many proposed loads stall or are derated heavily (as the 60\u201390% milestone derates suggest is common), hydro owners should expect smaller capacity-market revenues and fewer high-scarcity periods; hydro's strategic value hinges on which derated projects actually materialize. ISO-NE's quarterly TO survey and derate methodology are now the primary mechanism by which the RTO converts speculative load proposals into the demand scenarios that set hydro's forward revenue profile.",
+        "source_names_hydro": false,
+        "topics": [
+          "load-growth",
+          "capacity-ra"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "Seven prospective large-load projects totaling 648.5 MW nameplate are included in the draft 2027 forecast",
+            "quote": "NEMA Data Center 200 MW thru 2027; NEMA Heating Electrification 84 MW thru 2035; NEMA Commercial Development 57 MW thru 2029; SEMA Data Center 180 MW thru 2030; SEMA Industrial Development 30 MW thru 2028; CT General Electrification 60 MW thru 2040; NH Manufacturing 37.5 MW thru 2029",
+            "verified": false
+          },
+          {
+            "claim": "Milestone-based derate factors range from 60% to 90%",
+            "quote": "Entered into Study Agreement \u2013 60%; Interconnection Study Completed \u2013 70%; Construction agreement \u2013 80%; Achieved commercial operation \u2013 90%",
+            "verified": false
+          },
+          {
+            "claim": "Data centers receive an additional 70% utilization derate",
+            "quote": "A 70% derate factor is applied to data centers based on current industry practices",
+            "verified": true
+          },
+          {
+            "claim": "Final forecast will incorporate projects reported through Q4 2026",
+            "quote": "The final forecast will utilize projects reported through Q4 2026",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Victoria Rojo",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "2026-12-11 LFC A03 Draft 2027 Heating Electrification Forecast",
+        "filename": "a03_12112026_lfc_draft_2027_heating_electrification_forecast_presentation.pdf",
+        "url": "https://www.iso-ne.com/static-assets/documents/100042/a03_12112026_lfc_draft_2027_heating_electrification_forecast_presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-07",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Load-growth forecasting and electrification demand drive peak and seasonal scarcity, which directly affects the value of hydro's ramping and peaking capacity, and informs ISO-NE's resource-adequacy and transmission-planning studies that set the frame for hydro participation and revenue.",
+        "screened_at": "2026-12-08 23:17:24",
+        "ai_summary": "ISO-NE's Load Forecast Committee presents the draft 2027 Heating Electrification Forecast for the CELT 2027 (Capacity, Energy, Load, and Transmission) study. The forecast models county-level hourly demand impacts from adoption of space and water heating heat pumps across New England's residential and commercial building stock through 2050, using updated demand-modeling methodologies and revised adoption projections based on observed heat-pump field performance data from Efficiency Maine Trust and state policy feedback. Revisions to both adoption and demand models have significantly reduced the CELT 2027 forecast compared to 2026, with seasonal peak reductions of 20\u201335% and annual energy reductions of 17\u201320% across the 10\u201320 year horizon. The final heating electrification forecast will be incorporated into ISO-NE's overall load forecast for discussion at the February 12, 2027 Load Forecast Committee meeting.",
+        "hydro_read_through": "Although the document does not name hydropower or pumped storage, the electrification load forecast directly informs ISO-NE's resource-adequacy and transmission studies, which determine the system's need for peaking and ramping capacity. The forecast's estimates of winter and seasonal peak demand\u2014and critically, the weather-driven daily and hourly demand profiles\u2014are inputs to capacity markets, reserve requirements, and scarcity pricing signals that govern hydro's revenue. The updated methodology, moving from overstated to more realistic heat-pump demand curves, reduces the peak-scarcity assumptions ISO-NE would have used to set capacity-market CONE, reserve margins, and energy uplift; a lower forecast than expected may moderate both peak prices and the intensity of seasonal constraints that favor hydro peaking.",
+        "source_names_hydro": false,
+        "topics": [
+          "load-growth",
+          "capacity-ra"
+        ],
+        "directness": "direct",
+        "evidence": [
+          {
+            "claim": "Final forecast discussion at February 12, 2027 Load Forecast Committee meeting",
+            "quote": "The final forecast will be incorporated into the final load forecast, which will be discussed at the February 12, 2027 meeting of the Load Forecast Committee",
+            "verified": true
+          },
+          {
+            "claim": "Seasonal peak demand reductions of 20\u201335% from CELT 2026 to CELT 2027",
+            "quote": "Estimated seasonal peak reductions are 20-35%, depending on forecast year.",
+            "verified": true
+          },
+          {
+            "claim": "Annual energy impact reductions of 17\u201320% across 10\u201320 year horizon",
+            "quote": "20 Year: -20% 15 Year: -19% 10 Year: -17%",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Jon Black",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          },
+          {
+            "name": "Matthew Keller",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          }
+        ]
+      },
+      {
+        "type": "other",
+        "title": "2026-12-11 LFC A04 Draft 2027 Transportation Electrification Forecast",
+        "filename": "a04_12112026_lfc_draft_2027_transportation_electrification_forecast_presentation.pdf",
+        "url": "https://www.iso-ne.com/static-assets/documents/100042/a04_12112026_lfc_draft_2027_transportation_electrification_forecast_presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-07",
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Transportation electrification is a large-load growth driver that will increase peak and energy demand in New England, affecting both the value of existing hydro generation capacity and the design of demand-side managed-charging programs that hydro can supply into.",
+        "screened_at": "2026-12-08 23:17:37",
+        "ai_summary": "ISO-NE's Load Forecast Committee presents the draft 2027 Transportation Electrification Forecast, part of the CELT 2027 (Capacity, Energy, Load, and Transmission) planning study. The forecast models county-level hourly electricity demand from electric-vehicle adoption across five vehicle classes (personal and fleet light-duty vehicles, medium-duty delivery vehicles, school buses, and transit buses) through 2050. Cumulative New England personal light-duty EV adoption is projected to reach 1.81 million vehicles by 2036 (15.3% of stock) and 6.72 million by 2050 (56.8% of stock). The forecast incorporates managed-charging participation rates varying by state (7\u201332% in 2027), with 90% event adherence and annual enrollment increases of 1% per year. The methodology applies daily charging shapes, vehicle-miles-traveled assumptions, and temperature-dependent efficiency profiles to generate hourly demand across a 70-year weather simulation. Early-stage adoption has been revised downward from CELT 2026 to match observed 2026 Q3 registration data. The final forecast will be incorporated into the overall load forecast at the February 12, 2027 Load Forecast Committee meeting.",
+        "hydro_read_through": "The document does not mention hydropower or storage resources. However, New England load forecasting directly affects hydro asset value and operational strategy: large sustained load growth from transportation electrification will increase annual energy demand and potentially reshape seasonal and hourly peak patterns, raising the scarcity value of existing conventional hydro. Managed-charging programs (EV managed charging with 7\u201332% enrollment in 2027, growing 1% annually) represent a demand-side flexibility resource that competes with and potentially complements supply-side flexibility\u2014if charging can be shifted to off-peak hours and valley-filling periods, it reduces the need for fast ramping and spinning reserves, lowering the price hydro owners receive for ramping services; conversely, if managed charging is weak or concentrated in evening peak hours, it sharpens the ramp requirements hydro is best positioned to meet. The forecast's hourly detail and weather sensitivity will inform ISO-NE's adequacy studies and transmission planning, which determine whether hydro's summer and winter seasonal capacity accreditation and deliverability need revision.",
+        "source_names_hydro": false,
+        "topics": [
+          "load-growth",
+          "capacity-ra"
+        ],
+        "directness": "reference",
+        "evidence": [
+          {
+            "claim": "cumulative New England PLDV adoption forecast of 1.81 million vehicles by 2036 (15.3% of stock)",
+            "quote": "Forecast - 2036 1,810,599 | % of Stock 15.3%",
+            "verified": false
+          },
+          {
+            "claim": "cumulative PLDV adoption of 6.72 million by 2050 (56.8% of stock)",
+            "quote": "Forecast - 2050 6,721,264 | % of Stock 56.8%",
+            "verified": false
+          },
+          {
+            "claim": "2027 EVMC enrollment rates by state ranging from 7% to 32%",
+            "quote": "2027 EVMC Enrollment CT MA ME NH RI VT 8% 10% 7% 8% 7% 32%",
+            "verified": true
+          },
+          {
+            "claim": "90% event adherence rate and 1% annual enrollment increase for EVMC participation",
+            "quote": "EVMC participation is integrated into the forecast with a 90% event adherence rate and an annual enrollment increase of 1% per year",
+            "verified": true
+          },
+          {
+            "claim": "final forecast will be discussed at the February 12, 2027 Load Forecast Committee meeting",
+            "quote": "The final forecast will be incorporated into the final load forecast, which will be discussed at the February 12, 2027 meeting of the Load Forecast Committee",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": [
+          {
+            "name": "Matthew Keller",
+            "entity": "ISO-NE",
+            "role": "presenter",
+            "email": null
+          }
+        ]
       }
     ],
-    "meeting_hydro_effective": false,
-    "meeting_hydro_basis": null
+    "meeting_hydro_effective": true,
+    "meeting_hydro_basis": "both"
   },
   {
     "title": "Inter-area Planning Stakeholder Advisory Committee",
@@ -4717,9 +5639,9 @@
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
     "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={0AFB2AC5-60EE-4241-907F-D2C0D0E24726}",
-    "meeting_hydro_relevant": false,
-    "meeting_hydro_reason": "SRRTEP-S is a local/regional transmission-planning subcommittee focused on Dominion Energy's planning assumptions and supplemental infrastructure projects; these materials address transmission-asset planning and local grid reinforcement rather than market design, hydro revenue mechanisms, storage participation rules, or strategic policy that would affect NHA member operations or market compensation.",
-    "meeting_screened_at": "2026-12-05 20:13:07",
+    "meeting_hydro_relevant": true,
+    "meeting_hydro_reason": "SRRTEP-S (PJM's Southern Regional Reliability, Planning & Security working group) addresses transmission planning and resource adequacy, and the reliability-analysis update and local planning assumptions may touch hydro-relevant topics such as resource adequacy constructs, transmission expansion affecting deliverability, or seasonal energy-adequacy outlooks that influence hydro revenue and strategic positioning in PJM.",
+    "meeting_screened_at": "2026-12-08 23:14:23",
     "issues": [],
     "documents": [
       {
@@ -4729,12 +5651,12 @@
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-s/2026/20261210/20261210-item-02---2027-dominion-energy-local-planning-assumptions-presentation.pdf",
         "member_url": null,
         "posted_date": "2026-11-19",
-        "hydro_relevant": null,
-        "hydro_relevance_reason": null,
-        "screened_at": null,
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This document describes Dominion Energy's local transmission planning assumptions and project evaluation criteria for the PJM South region \u2014 asset management, equipment replacement, and interconnection requirements \u2014 none of which address energy pricing, ancillary services, capacity accreditation, storage participation rules, or other mechanisms affecting hydropower or pumped-storage revenue, compliance obligations, or strategic options.",
+        "screened_at": "2026-12-08 23:17:40",
         "ai_summary": null,
         "hydro_read_through": null,
-        "source_names_hydro": null,
+        "source_names_hydro": false,
         "topics": [],
         "directness": null,
         "evidence": [],
@@ -4748,21 +5670,124 @@
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-s/2026/20261210/20261210-item-03---dom-supplemental-projects-presentation.pdf",
         "member_url": null,
         "posted_date": "2026-12-01",
-        "hydro_relevant": null,
-        "hydro_relevance_reason": null,
-        "screened_at": null,
+        "hydro_relevant": true,
+        "hydro_relevance_reason": "Load growth and transmission planning affecting deliverability to customers: Dominion's supplemental projects include multiple large-load interconnections (up to 77 MW total projected load) and transmission upgrades that illustrate how transmission-constrained regions plan around growing customer demand, relevant to understanding regional scarcity signals and transmission barriers that affect hydropower deliverability and market value.",
+        "screened_at": "2026-12-08 23:17:56",
+        "ai_summary": "PJM's SRRTEP-S Committee reviewed Dominion Energy's supplemental transmission projects (needs and solutions meetings held December 10, 2026). Needs identified include: customer load requests at Sockman Substation (5.1 MW initial, 29 MW by 2034, in-service 01/02/2028); Lawrenceville Substation (14.7 MW 2029, 23.1 MW 2038, in-service 12/31/2029); Sapony Substation (40.1 MW 2028, 41.4 MW 2031, in-service 12/31/2028); and Rocket Substation (20 MW, in-service 12/31/2027). Equipment-condition replacements include Line #131 (5.4 miles, in-service 12/28/2028) and Welco Tap Line (in-service 12/31/2027). Solutions presented include Metcalf Substation transformer installation ($3M, in-service 11/19/2027), Guill Town substation ($26.3M, in-service 05/30/2029) for generator protection compliance, and Bainbridge substation ($8.68M, in-service 12/8/2027) serving Virginia Natural Gas. Stakeholder comment periods follow each stage per the posted schedule (10 days after needs/solutions meetings; 10 days prior to local plan submission).",
+        "hydro_read_through": "This document does not mention hydropower or storage resources directly. However, the presentation maps Dominion's near-term transmission constraints and load-driven expansion needs across its planning zone. For hydro operators considering transmission-dependent markets or existing interconnections in the Mid-Atlantic, this illustrates the region's tightening transmission and load conditions: large industrial loads (up to 77 MW projected in one substation) and equipment-age-driven replacements suggest growing scarcity and potentially higher locational energy and ancillary-services values. The timeline and project costs also provide context for understanding whether transmission upgrades will relieve or sustain bottlenecks affecting hydro export capability from the region.",
+        "source_names_hydro": false,
+        "topics": [
+          "transmission",
+          "load-growth"
+        ],
+        "directness": "reference",
+        "evidence": [
+          {
+            "claim": "Sockman Substation load growth: 5.1 MW initial in 2028, 29 MW by 2034, in-service 01/02/2028",
+            "quote": "The initial load is projected to be approximately 5.1 MW in 2028, and total load is projected to be 29 MW by 2034. ... Requested in-service date is 01/02/2028.",
+            "verified": false
+          },
+          {
+            "claim": "Lawrenceville Substation load: 14.7 MW in 2029, 23.1 MW in 2038, in-service 12/31/2029",
+            "quote": "The total load is projected to be approximately 14.7 MW in 2029 and 23.1 MW in 2038. ... Requested in-service date is 12/31/2029.",
+            "verified": false
+          },
+          {
+            "claim": "Sapony Substation load: 40.1 MW in 2028, 41.4 MW in 2031, in-service 12/31/2028",
+            "quote": "The total load is projected to be approximately 40.1 MW in 2028 and 41.4 MW in 2031. ... Requested in-service date is 12/31/2028.",
+            "verified": false
+          },
+          {
+            "claim": "Rocket Substation: 20 MW load, in-service 12/31/2027",
+            "quote": "The projected station load is 20 MW. Expected in-service date is 12/31/2027.",
+            "verified": true
+          },
+          {
+            "claim": "Line #131 replacement: 5.4 miles, in-service 12/28/2028",
+            "quote": "Dominion Energy has identified a need to replace approximately 5.4 miles of the 115 kV Line #131 (Endless Caverns to Timberville) ... Expected in-service date is 12/28/2028.",
+            "verified": false
+          },
+          {
+            "claim": "Welco Tap Line in-service date 12/31/2027",
+            "quote": "Expected in-service date is 12/31/2027.",
+            "verified": true
+          },
+          {
+            "claim": "Metcalf Substation: $3M, in-service 11/19/2027",
+            "quote": "Estimated Project Cost: $3M (substation only) ... Expected in-service date is 11/19/2027.",
+            "verified": false
+          },
+          {
+            "claim": "Guill Town substation: $26.3M, in-service 05/30/2029",
+            "quote": "Estimated Project Cost: $26.3M (substation only) ... Projected In-Service Date: 05/30/2029",
+            "verified": false
+          },
+          {
+            "claim": "Bainbridge substation: $8.68M total ($7.36M T-line; $1.31M Substation), in-service 12/8/2027",
+            "quote": "Estimated Project Cost: $8.68M ($7.36M T-line; $1.31M Substation) ... Projected In-Service Date: 12/8/2027",
+            "verified": false
+          },
+          {
+            "claim": "Stakeholder comment period: 10 days after Needs Meeting",
+            "quote": "Stakeholder comments 10 days after Needs Meeting",
+            "verified": true
+          },
+          {
+            "claim": "Stakeholder comment period: 10 days after Solutions Meeting",
+            "quote": "Stakeholder comments 10 days after Solutions Meeting",
+            "verified": true
+          }
+        ],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "presentation",
+        "title": "Item 01 \u2013 Srrtep South \u2013 Reliability Analysis Update Presentation",
+        "filename": "20261210-item-01---srrtep-south---reliability-analysis-update-presentation.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-s/2026/20261210/20261210-item-01---srrtep-south---reliability-analysis-update-presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-07",
+        "hydro_relevant": false,
+        "hydro_relevance_reason": "This is a PJM transmission-planning document addressing local distribution and sub-transmission reliability in the DOM zone through conventional infrastructure upgrades (reconductoring, substation work, capacitor installation); it does not address hydro revenue mechanisms, hydro-specific compliance rules, or strategic options affecting hydro owners.",
+        "screened_at": "2026-12-08 23:18:00",
         "ai_summary": null,
         "hydro_read_through": null,
-        "source_names_hydro": null,
+        "source_names_hydro": false,
         "topics": [],
         "directness": null,
         "evidence": [],
         "issues": [],
-        "stakeholders": []
+        "stakeholders": [
+          {
+            "name": "Benjamin Fiedler",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": "Benjamin.Fiedler@pjm.com"
+          },
+          {
+            "name": "Joshua Blume",
+            "entity": "PJM",
+            "role": "presenter",
+            "email": "Joshua.Blume@pjm.com"
+          },
+          {
+            "name": "Katherine Graham",
+            "entity": "PJM",
+            "role": "secretary",
+            "email": "Katherine.Graham@pjm.com"
+          },
+          {
+            "name": "Stanley Sliwa",
+            "entity": "PJM",
+            "role": "facilitator",
+            "email": "Stanley.Sliwa@pjm.com"
+          }
+        ]
       }
     ],
-    "meeting_hydro_effective": false,
-    "meeting_hydro_basis": null
+    "meeting_hydro_effective": true,
+    "meeting_hydro_basis": "both"
   },
   {
     "title": "SRRTEP-MA Meeting",
@@ -6139,6 +7164,25 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "report",
+        "title": "03 Operations Report - November 2026",
+        "filename": "03_Operations_Report_202611_v1.pdf",
+        "url": "https://www.nyiso.com/documents/20142/59890322/03_Operations_Report_202611_v1.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -6261,10 +7305,30 @@
     "detail_url": "https://www.caiso.com/meetings-events/calendar/market-update-dec-10-2026-1000-am",
     "materials_url": "https://www.caiso.com/meetings-events/topics/market-update",
     "meeting_hydro_relevant": false,
-    "meeting_hydro_reason": "A generic 'Market Update' title without specific agenda items or topic details provides no basis to identify substantive hydropower-relevant discussion of revenue mechanisms, compliance obligations, or strategic options; general market updates typically cover routine metrics and operational data rather than tariff, design, or policy changes affecting hydro.",
-    "meeting_screened_at": "2026-11-25 22:00:41",
+    "meeting_hydro_reason": "A generic bi-weekly market update agenda with no itemized topics visible cannot be assessed for relevance; the title and committee type alone provide no signal that this meeting will address hydropower revenue, obligations, or strategic options.",
+    "meeting_screened_at": "2026-12-08 23:14:25",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Agenda - Bi-weekly Market Update Dec 10, 2026",
+        "filename": "agenda-bi-weekly-market-update-dec-10-2026.pdf",
+        "url": "https://www.caiso.com/documents/agenda-bi-weekly-market-update-dec-10-2026.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": false,
     "meeting_hydro_basis": null
   },
@@ -6322,11 +7386,11 @@
   {
     "title": "Market Simulation - Extended Day-Ahead Market Enhancements 2026",
     "date": "2026-12-10",
-    "time": "1:00 PM - 2:00 PM PT",
+    "time": "2:30 PM - 3:30 PM PT",
     "rto": "CAISO",
     "committee": "Market simulation",
     "source_url": "https://www.caiso.com/meetings-events/meetings",
-    "detail_url": "https://www.caiso.com/meetings-events/calendar/market-simulation-extended-day-ahead-market-enhancements-2026-dec-10-2026-0100-pm",
+    "detail_url": "https://www.caiso.com/meetings-events/calendar/market-simulation-extended-day-ahead-market-enhancements-2026-dec-10-2026-0230-pm",
     "materials_url": "https://www.caiso.com/meetings-events/topics/market-simulation",
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Extended Day-Ahead Market (EDAM) enhancements directly affect hydro revenue through energy price formation, interregional transfer capability, and participation rules for storage and variable resources across the WEIM/EDAM governance footprint that NHA members actively monitor for strategic market-seam choices.",
@@ -6740,6 +7804,175 @@
             "email": "Mark.Stanisz@pjm.com"
           }
         ]
+      },
+      {
+        "type": "agenda",
+        "title": "Agenda \u2013 Updated",
+        "filename": "20261209-agenda---updated.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-agenda---updated.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
+            "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
+            "status": "solution alternatives proposed",
+            "stakeholder_phase": "packages",
+            "committee_owner": "other",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
+          }
+        ],
+        "stakeholders": []
+      },
+      {
+        "type": "agenda",
+        "title": "Agenda \u2013 Updated Doc",
+        "filename": "20261209-agenda---updated-doc.docx",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-agenda---updated-doc.docx",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
+            "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
+            "status": "solution alternatives proposed",
+            "stakeholder_phase": "packages",
+            "committee_owner": "other",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
+          }
+        ],
+        "stakeholders": []
+      },
+      {
+        "type": "manual",
+        "title": "Item 01a \u2013 Stakeholder Comments On Large Load Registry Draft Manual Language",
+        "filename": "20261209-item-01a---stakeholder-comments-on-large-load-registry-draft-manual-language.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-item-01a---stakeholder-comments-on-large-load-registry-draft-manual-language.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "manual",
+        "title": "Item 01b \u2013 Draft Manual Language \u2013 Large Load Registry \u2013 November 2026 MRC First Read \u2013 Version 1",
+        "filename": "20261209-item-01b---draft-manual-language---large-load-registry---november-2026-mrc-first-read---version-1.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-item-01b---draft-manual-language---large-load-registry---november-2026-mrc-first-read---version-1.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
+            "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
+            "status": "solution alternatives proposed",
+            "stakeholder_phase": "packages",
+            "committee_owner": "other",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
+          }
+        ],
+        "stakeholders": []
+      },
+      {
+        "type": "manual",
+        "title": "Item 01b \u2013 Draft Manual Language \u2013 Large Load Registry \u2013 Reflecting Stakeholder Feedback After MRC First Read \u2013 Version 2 \u2013 Clean",
+        "filename": "20261209-item-01b---draft-manual-language---large-load-registry---reflecting-stakeholder-feedback-after-mrc-first-read---version-2---clean.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-item-01b---draft-manual-language---large-load-registry---reflecting-stakeholder-feedback-after-mrc-first-read---version-2---clean.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
+            "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
+            "status": "solution alternatives proposed",
+            "stakeholder_phase": "packages",
+            "committee_owner": "other",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
+          }
+        ],
+        "stakeholders": []
+      },
+      {
+        "type": "manual",
+        "title": "Item 01b \u2013 Draft Manual Language \u2013 Large Load Registry \u2013 Reflecting Stakeholder Feedback After MRC First Read \u2013 Version 2 \u2013 Redline",
+        "filename": "20261209-item-01b---draft-manual-language---large-load-registry---reflecting-stakeholder-feedback-after-mrc-first-read---version-2---redline.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-item-01b---draft-manual-language---large-load-registry---reflecting-stakeholder-feedback-after-mrc-first-read---version-2---redline.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
+            "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
+            "status": "solution alternatives proposed",
+            "stakeholder_phase": "packages",
+            "committee_owner": "other",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
+          }
+        ],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -6758,7 +7991,27 @@
     "meeting_hydro_reason": "Order 2023 cluster studies directly affect interconnection queues and deliverability for new and upgraded hydro resources; ISO-NE's Planning Advisory Committee discussion of implementation lessons will inform how existing and prospective hydro owners navigate interconnection rules and timelines.",
     "meeting_screened_at": "2026-11-23 23:36:12",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Lessons Learned: Implementing Order No. 2023 Cluster Studies Agenda",
+        "filename": "agenda_orderno2023_lessonslearned.pdf",
+        "url": "https://www.iso-ne.com/static-assets/documents/100042/agenda_orderno2023_lessonslearned.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": true,
     "meeting_hydro_basis": "meeting_screen"
   },
@@ -8044,6 +9297,25 @@
             "email": null
           }
         ]
+      },
+      {
+        "type": "report",
+        "title": "3 Market Operations Report",
+        "filename": "Revised.Market%20Operations%20Report.BIC_12.09.26.pdf",
+        "url": "https://www.nyiso.com/documents/20142/59877905/Revised.Market%20Operations%20Report.BIC_12.09.26.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -9773,6 +11045,44 @@
             "email": null
           }
         ]
+      },
+      {
+        "type": "decision",
+        "title": "Decision on WEIM and EDAM Charter Waiver for WEM Governing Body Memberships - Board Memo - Dec 2026",
+        "filename": "decision-on-weim-and-edam-charter-waiver-for-wem-governing-body-memberships-board-memo-dec-2026.pdf",
+        "url": "https://www.caiso.com/documents/decision-on-weim-and-edam-charter-waiver-for-wem-governing-body-memberships-board-memo-dec-2026.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "decision",
+        "title": "Attachment A - Decision on WEM Governing Body memberships - ISO Memo - Nov 30, 2026",
+        "filename": "attachment-a-decision-on-wem-governing-body-memberships-iso-memo-nov-30-2026.pdf",
+        "url": "https://www.caiso.com/documents/attachment-a-decision-on-wem-governing-body-memberships-iso-memo-nov-30-2026.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -15315,7 +16625,7 @@
         "filename": "item-06---special-teac-fo1920-ltrtp-benefits---20261208.pdf",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261208-special/item-06---special-teac-fo1920-ltrtp-benefits---20261208.pdf",
         "member_url": null,
-        "posted_date": "2026-12-03",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "PJM's Order 1920 long-term transmission-planning benefit methodology directly affects how transmission projects that serve or co-locate with energy-limited resources like conventional hydro and pumped storage are valued and prioritized, particularly through the value-of-lost-load parameter and production-cost modeling that captures dispatch and congestion patterns.",
         "screened_at": "2026-12-04 20:48:51",
@@ -16231,6 +17541,25 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "2026-12-08 MC A00 - Actions Letter",
+        "filename": "a00_mc_2026_12_08_actions_letter.pdf",
+        "url": "https://www.iso-ne.com/static-assets/documents/100042/a00_mc_2026_12_08_actions_letter.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -16618,7 +17947,7 @@
         "filename": "20261208 IPWG Item 05 BPM15_Redline_and_PSCAD_Template.zip",
         "url": "https://cdn.misoenergy.org/20261208%20IPWG%20Item%2005%20BPM15_Redline_and_PSCAD_Template799991.zip",
         "member_url": null,
-        "posted_date": "2026-12-07",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "MISO interconnection queue reform and Business Practice Manual (BPM) changes touch surplus interconnection service, uprates at existing plants, and deliverability \u2014 all direct obligations and strategic options for hydro owners seeking to expand or interconnect new capacity.",
         "screened_at": "2026-12-04 20:49:15",
@@ -16639,7 +17968,7 @@
         "filename": "20261208 IPWG Item 02 Liaison Report.pdf",
         "url": "https://cdn.misoenergy.org/20261208%20IPWG%20Item%2002%20Liaison%20Report799959.pdf",
         "member_url": null,
-        "posted_date": "2026-12-03",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "Interconnection queue management and expedited-review processes directly affect hydro and PSH projects' ability to reach commercial operation and achieve revenue\u2014project timing, study-cycle caps, and withdrawal provisions change interconnection costs and execution risk for developers in MISO.",
         "screened_at": "2026-12-04 20:49:28",
@@ -16741,7 +18070,7 @@
         "filename": "20261208 IPWG Item 05 IBR Model Quality Testing and BESS GFM Validation (PAC-2024-2).pdf",
         "url": "https://cdn.misoenergy.org/20261208%20IPWG%20Item%2005%20IBR%20Model%20Quality%20Testing%20and%20BESS%20GFM%20Validation%20%28PAC-2024-2%29799961.pdf",
         "member_url": null,
-        "posted_date": "2026-12-07",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "MISO is revising interconnection model quality testing (MQT) and BESS grid-forming (GFM) validation requirements in BPM-015, which establish technical submission standards and testing criteria that apply to all generators, storage, and IBRs in the interconnection queue \u2014 a direct obligation affecting hydro and PSH facilities seeking to interconnect or modify, and setting precedent for how variable and storage resources are validated.",
         "screened_at": "2026-12-04 20:49:48",
@@ -16795,7 +18124,7 @@
         "filename": "20261208 IPWG Item 06 BPM-015-r34 Generator Interconnection Redlines.pdf",
         "url": "https://cdn.misoenergy.org/20261208%20IPWG%20Item%2006%20BPM-015-r34%20Generator%20Interconnection%20Redlines800684.pdf",
         "member_url": null,
-        "posted_date": "2026-12-07",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "BPM-015-r34 revises MISO's generator interconnection procedures covering site-control requirements, storage limitations in GIAs, surplus interconnection service, and facility-replacement processes\u2014all directly affecting interconnection obligations and strategic options for generating resources including storage.",
         "screened_at": "2026-12-08 01:34:18",
@@ -16942,7 +18271,7 @@
         "filename": "20261208 IPWG Item 06 Queue Cycle Restudy Process BPM-015 Updates (PAC-2023-1).pdf",
         "url": "https://cdn.misoenergy.org/20261208%20IPWG%20Item%2006%20Queue%20Cycle%20Restudy%20Process%20BPM-015%20Updates%20%28PAC-2023-1%29800685.pdf",
         "member_url": null,
-        "posted_date": "2026-12-07",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "MISO proposes limiting reliability-only restudies in its interconnection queue to one per cycle (DPP-2022 forward), a direct change to interconnection and deliverability rules that affects how new generation resources, including hydropower, navigate the queue and cost allocation.",
         "screened_at": "2026-12-08 01:34:25",
@@ -17017,6 +18346,25 @@
             "email": null
           }
         ]
+      },
+      {
+        "type": "other",
+        "title": "20261208 IPWG Item 01d Management Plan.pdf",
+        "filename": "20261208 IPWG Item 01d Management Plan.pdf",
+        "url": "https://cdn.misoenergy.org/20261208%20IPWG%20Item%2001d%20Management%20Plan800750.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -17323,6 +18671,25 @@
             "verified": true
           }
         ],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "report",
+        "title": "20261208 EPR-TSTF Item 02 EPR Results and MISO Recommendation_UPDATED.pdf",
+        "filename": "20261208 EPR-TSTF Item 02 EPR Results and MISO Recommendation_UPDATED.pdf",
+        "url": "https://cdn.misoenergy.org/20261208%20EPR-TSTF%20Item%2002%20EPR%20Results%20and%20MISO%20Recommendation_UPDATED799992.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
         "issues": [],
         "stakeholders": []
       }
@@ -20167,7 +21534,28 @@
     "meeting_hydro_relevant": false,
     "meeting_hydro_reason": "Board of Directors meetings at ERCOT typically cover corporate governance, organizational performance, and administrative matters rather than specific market-design mechanisms affecting hydropower revenue, compliance, or strategic options.",
     "meeting_screened_at": "2026-11-21 18:49:21",
-    "issues": [],
+    "issues": [
+      {
+        "rto": "ERCOT",
+        "native_id": "NPRR1317",
+        "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
+        "status": "Pending",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
+        "is_open": 1,
+        "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
+      },
+      {
+        "rto": "ERCOT",
+        "native_id": "PGRR140",
+        "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
+        "status": "Pending",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
+        "is_open": 1,
+        "url": "https://www.ercot.com/mktrules/issues/PGRR140"
+      }
+    ],
     "documents": [
       {
         "type": "agenda",
@@ -20204,7 +21592,28 @@
             "verified": true
           }
         ],
-        "issues": [],
+        "issues": [
+          {
+            "rto": "ERCOT",
+            "native_id": "NPRR1317",
+            "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
+            "status": "Pending",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
+            "is_open": 1,
+            "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
+          },
+          {
+            "rto": "ERCOT",
+            "native_id": "PGRR140",
+            "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
+            "status": "Pending",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
+            "is_open": 1,
+            "url": "https://www.ercot.com/mktrules/issues/PGRR140"
+          }
+        ],
         "stakeholders": [
           {
             "name": "Brandon Gleason",
@@ -23932,8 +25341,8 @@
     "detail_url": "https://www.iso-ne.com/calendar?eventId=160085",
     "materials_url": null,
     "meeting_hydro_relevant": false,
-    "meeting_hydro_reason": "The posted materials consist of routine meeting notices, a system operations report, and composite materials with no specific agenda items disclosed that would indicate coverage of market-design topics affecting hydropower revenue, compliance obligations, or strategic options.",
-    "meeting_screened_at": "2026-12-05 20:13:36",
+    "meeting_hydro_reason": "The posted materials are procedural notices, a routine operations report, and composite documents without disclosed agenda items; without visibility into specific topics (capacity accreditation, ancillary services, storage participation, price formation, or other market-design axes), no relevance to hydropower revenue, compliance, or strategy can be inferred.",
+    "meeting_screened_at": "2026-12-08 23:14:28",
     "issues": [],
     "documents": [
       {
@@ -24000,6 +25409,25 @@
         "url": "https://www.iso-ne.com/static-assets/documents/100042/npc-2026-12-03-composite4.pdf",
         "member_url": null,
         "posted_date": "2026-12-03",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "2026-12-03 PC Notice of Actions",
+        "filename": "npc-noa-2026-12-03.pdf",
+        "url": "https://www.iso-ne.com/static-assets/documents/100042/npc-noa-2026-12-03.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
         "hydro_relevant": null,
         "hydro_relevance_reason": null,
         "screened_at": null,
@@ -30372,7 +31800,7 @@
         "filename": "20261202 AC Item 02 Liaison Report.pdf",
         "url": "https://cdn.misoenergy.org/20261202%20AC%20Item%2002%20Liaison%20Report798110.pdf",
         "member_url": null,
-        "posted_date": "2026-11-24",
+        "posted_date": "2026-12-08",
         "hydro_relevant": false,
         "hydro_relevance_reason": "This is a liaison/administrative report covering market-data platform transitions, board meeting logistics, and stakeholder-satisfaction survey results\u2014none of which touch hydro or PSH revenue streams, compliance obligations, or strategic options.",
         "screened_at": "2026-11-24 22:25:33",
@@ -32746,7 +34174,7 @@
         "filename": "20261201-item-07---destf-timeline---presentation.pdf",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2026/20261201/20261201-item-07---destf-timeline---presentation.pdf",
         "member_url": null,
-        "posted_date": "2026-11-26",
+        "posted_date": "2026-12-08",
         "hydro_relevant": true,
         "hydro_relevance_reason": "PJM's Duress-driven Energy Service Task Force (DESTF) redesigns the Reliability Must-Run (RMR) retirement-replacement process, which affects how generation\u2014including dispatchable resources like conventional hydro\u2014can be retained or replaced for reliability, and how transmission and generation alternatives compete to defer retirements.",
         "screened_at": "2026-11-26 21:32:28",
@@ -39104,8 +40532,8 @@
     "detail_url": null,
     "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={3D178A76-1883-4BD6-9C8F-478D3582A56F}",
     "meeting_hydro_relevant": false,
-    "meeting_hydro_reason": "The posted materials\u2014Account Manager Refresh feedback, agenda, and agenda document\u2014contain no substantive discussion of market design, pricing, ancillary services, capacity accreditation, storage participation, or operational rules that would affect hydropower or pumped-storage revenue, compliance, or strategy.",
-    "meeting_screened_at": "2026-12-05 20:13:50",
+    "meeting_hydro_reason": "The posted materials\u2014'Account Manager Refresh' and camera feedback presentations\u2014indicate internal administrative and IT training content unrelated to market design, revenue mechanisms, compliance obligations, or strategic options affecting hydropower operations.",
+    "meeting_screened_at": "2026-12-08 23:14:29",
     "issues": [],
     "documents": [
       {
@@ -39153,6 +40581,25 @@
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/forums/tech-change/2026/20261123/20261123-agenda-doc.docx",
         "member_url": null,
         "posted_date": "2026-11-23",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "presentation",
+        "title": "Item 02 \u2013 Account Manager Refresh \u2013 Cam Feedback \u2013 Presentation",
+        "filename": "20261123-item-02---account-manager-refresh---cam-feedback---presentation.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/forums/tech-change/2026/20261123/20261123-item-02---account-manager-refresh---cam-feedback---presentation.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-08",
         "hydro_relevant": null,
         "hydro_relevance_reason": null,
         "screened_at": null,
@@ -49239,8 +50686,8 @@
         "native_id": "NPRR1317",
         "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
       },
@@ -49289,8 +50736,8 @@
         "native_id": "PGRR140",
         "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/PGRR140"
       }
@@ -49348,8 +50795,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -49398,8 +50845,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -49513,8 +50960,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -49563,8 +51010,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -49664,8 +51111,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -49714,8 +51161,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -49754,8 +51201,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -49804,8 +51251,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -49844,8 +51291,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -49894,8 +51341,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -49934,8 +51381,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -49984,8 +51431,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -50024,8 +51471,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -50074,8 +51521,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           }
@@ -96955,8 +98402,8 @@
         "native_id": "NPRR1317",
         "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
       },
@@ -96995,8 +98442,8 @@
         "native_id": "PGRR140",
         "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/PGRR140"
       },
@@ -97054,8 +98501,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -97094,8 +98541,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -97251,8 +98698,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -97291,8 +98738,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -97454,8 +98901,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -97494,8 +98941,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -97554,8 +99001,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -97594,8 +99041,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -150165,8 +151612,8 @@
         "native_id": "PGRR140",
         "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/PGRR140"
       },
@@ -150224,8 +151671,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -150339,8 +151786,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -150413,8 +151860,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -150593,8 +152040,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -150764,8 +152211,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -150999,8 +152446,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151066,8 +152513,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151176,8 +152623,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151367,8 +152814,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151451,8 +152898,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151518,8 +152965,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151628,8 +153075,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151701,8 +153148,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151785,8 +153232,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151871,8 +153318,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -151944,8 +153391,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -152035,8 +153482,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -152095,8 +153542,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -152175,8 +153622,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -185765,8 +187212,8 @@
         "native_id": "NPRR1317",
         "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
       },
@@ -185869,8 +187316,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -185977,8 +187424,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -186070,8 +187517,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -186150,8 +187597,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -186332,8 +187779,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -186419,8 +187866,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -186499,8 +187946,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -247369,8 +248816,8 @@
         "native_id": "NPRR1317",
         "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
       },
@@ -247548,8 +248995,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -247774,8 +249221,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -247982,8 +249429,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -248155,8 +249602,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -248330,8 +249777,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -248581,8 +250028,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -248808,8 +250255,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -248975,8 +250422,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -249135,8 +250582,8 @@
             "native_id": "NPRR1317",
             "canonical_name": "NPRR1317 \u2014 Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/NPRR1317"
           },
@@ -259011,8 +260458,8 @@
         "native_id": "PGRR140",
         "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
         "status": "Pending",
-        "stakeholder_phase": "Board for consideration",
-        "committee_owner": "BOARD",
+        "stakeholder_phase": "PUCT for consideration",
+        "committee_owner": "PUCT",
         "is_open": 1,
         "url": "https://www.ercot.com/mktrules/issues/PGRR140"
       },
@@ -259095,8 +260542,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259247,8 +260694,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259311,8 +260758,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259396,8 +260843,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259460,8 +260907,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259551,8 +260998,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259627,8 +261074,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259731,8 +261178,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259824,8 +261271,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -259993,8 +261440,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -260186,8 +261633,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -260246,8 +261693,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -260308,8 +261755,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
@@ -260387,8 +261834,8 @@
             "native_id": "PGRR140",
             "canonical_name": "PGRR140 \u2014 Related to NPRR1317, Creation of Non-Settled Generator (NSG) and Clarification of the Types, Usage, and Registration of Distributed Generation",
             "status": "Pending",
-            "stakeholder_phase": "Board for consideration",
-            "committee_owner": "BOARD",
+            "stakeholder_phase": "PUCT for consideration",
+            "committee_owner": "PUCT",
             "is_open": 1,
             "url": "https://www.ercot.com/mktrules/issues/PGRR140"
           },
