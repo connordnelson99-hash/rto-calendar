@@ -1,5 +1,22 @@
 [
   {
+    "title": "MSUF Net Conference",
+    "date": "2027-03-17",
+    "time": "2:00 PM - 4:00 PM CT",
+    "rto": "SPP Markets +",
+    "committee": "Markets+ Settlements User Forum",
+    "source_url": "https://www.spp.org/events/",
+    "detail_url": "https://www.spp.org/calendar-list/marketsplus-settlements-user-forum-net-conference-20270317/",
+    "materials_url": "https://www.spp.org/spp-documents-filings/?id=575244",
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [],
+    "meeting_hydro_effective": null,
+    "meeting_hydro_basis": null
+  },
+  {
     "title": "MGHGTF Net Conference",
     "date": "2027-03-15",
     "time": "11:00 AM - 3:00 PM CT",
@@ -476,6 +493,43 @@
     "meeting_hydro_basis": null
   },
   {
+    "title": "Settlement User Group",
+    "date": "2026-12-30",
+    "time": "10:00 AM - 11:00 AM PT",
+    "rto": "CAISO",
+    "committee": "Settlements User Group (SUG)",
+    "source_url": "https://www.caiso.com/meetings-events/meetings",
+    "detail_url": "https://www.caiso.com/meetings-events/calendar/settlement-user-group-dec-30-2026-1000-am",
+    "materials_url": "https://www.caiso.com/meetings-events/topics/settlement-user-group",
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Agenda - Settlement User Group - Dec 16, 2026",
+        "filename": "agenda-settlement-user-group-dec-16-2026.pdf",
+        "url": "https://www.caiso.com/documents/agenda-settlement-user-group-dec-16-2026.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
+    "meeting_hydro_effective": null,
+    "meeting_hydro_basis": null
+  },
+  {
     "title": "December 25, 2026 - PJM Holiday Meeting",
     "date": "2026-12-25",
     "time": null,
@@ -625,12 +679,70 @@
     "committee": "TEAC Special Session - 2026 RTEP Window 1 Update",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/committees-and-groups/meeting-center.aspx",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={85276CC5-33AD-491F-A059-D5DF20CBADD0}",
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "PJM's 2026 RTEP (Regional Transmission Expansion Plan) window update addresses transmission planning and expansion that directly affects hydropower deliverability, interregional transfer capability, and resource adequacy constructs\u2014core strategic-option drivers for hydro operators in the PJM footprint and neighboring interconnections.",
     "meeting_screened_at": "2026-12-05 20:12:51",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Agenda",
+        "filename": "20261221-agenda.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261221/20261221-agenda.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "agenda",
+        "title": "Agenda Doc",
+        "filename": "20261221-agenda-doc.docx",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261221/20261221-agenda-doc.docx",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "report",
+        "title": "Item 01 \u2013 2026 RTEP Window 1 Update",
+        "filename": "20261221-item-01---2026-rtep-window-1-update.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261221/20261221-item-01---2026-rtep-window-1-update.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": true,
     "meeting_hydro_basis": "meeting_screen"
   },
@@ -698,7 +810,18 @@
         "topics": [],
         "directness": null,
         "evidence": [],
-        "issues": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "d63cb446-6161-48ca-9bd5-83411c918ada",
+            "canonical_name": "Powering Reliability Through Market Design",
+            "status": "evaluation in progress",
+            "stakeholder_phase": "education",
+            "committee_owner": "pjm",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details-non-stakeholder.aspx?Issue=d63cb446-6161-48ca-9bd5-83411c918ada"
+          }
+        ],
         "stakeholders": []
       },
       {
@@ -717,7 +840,18 @@
         "topics": [],
         "directness": null,
         "evidence": [],
-        "issues": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "d63cb446-6161-48ca-9bd5-83411c918ada",
+            "canonical_name": "Powering Reliability Through Market Design",
+            "status": "evaluation in progress",
+            "stakeholder_phase": "education",
+            "committee_owner": "pjm",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details-non-stakeholder.aspx?Issue=d63cb446-6161-48ca-9bd5-83411c918ada"
+          }
+        ],
         "stakeholders": []
       },
       {
@@ -736,7 +870,18 @@
         "topics": [],
         "directness": null,
         "evidence": [],
-        "issues": [],
+        "issues": [
+          {
+            "rto": "PJM",
+            "native_id": "d63cb446-6161-48ca-9bd5-83411c918ada",
+            "canonical_name": "Powering Reliability Through Market Design",
+            "status": "evaluation in progress",
+            "stakeholder_phase": "education",
+            "committee_owner": "pjm",
+            "is_open": 1,
+            "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details-non-stakeholder.aspx?Issue=d63cb446-6161-48ca-9bd5-83411c918ada"
+          }
+        ],
         "stakeholders": []
       }
     ],
@@ -1066,7 +1211,7 @@
         "filename": "20261218-item-03---charles-river-associates-review-of-data-center-forecast-presentation.pdf",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20261218/20261218-item-03---charles-river-associates-review-of-data-center-forecast-presentation.pdf",
         "member_url": null,
-        "posted_date": "2026-12-15",
+        "posted_date": "2026-12-16",
         "hydro_relevant": null,
         "hydro_relevance_reason": null,
         "screened_at": null,
@@ -1195,7 +1340,7 @@
     "date": "2026-12-18",
     "time": "9:30 AM",
     "rto": "ERCOT",
-    "committee": "Supply Analysis Working Group",
+    "committee": "IBRWG Inverter-Based Resource Working Group",
     "source_url": "https://www.ercot.com/calendar",
     "detail_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
     "materials_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
@@ -2015,6 +2160,44 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "1_ERCOT_Batch_Workshop5b_20261217",
+        "filename": "1_ERCOT_Batch_Workshop5b_20261217.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/16/1_ERCOT_Batch_Workshop5b_20261217.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "report",
+        "title": "ERCOT_PCLR Fixes and AOC Dec 17 Batch_updated",
+        "filename": "ERCOT_PCLR-Fixes-and-AOC-Dec-17-Batch_updated.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/16/ERCOT_PCLR-Fixes-and-AOC-Dec-17-Batch_updated.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": false,
@@ -2229,6 +2412,25 @@
         "title": "ERCOT-TWG-2026-12-17-Main_Slide_Deck",
         "filename": "ERCOT-TWG-2026-12-17-Main_Slide_Deck.pptx",
         "url": "https://www.ercot.com/files/docs/2026/12/16/ERCOT-TWG-2026-12-17-Main_Slide_Deck.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "ERCOT TWG 20261217 DIP",
+        "filename": "ERCOT-TWG-2026-12-17-DIP-Updates.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/16/ERCOT-TWG-2026-12-17-DIP-Updates.pptx",
         "member_url": null,
         "posted_date": "2026-12-16",
         "hydro_relevant": null,
@@ -2587,14 +2789,31 @@
     "meeting_hydro_basis": null
   },
   {
+    "title": "Customer Support Bridge - GHG Phase 1 Deployment",
+    "date": "2026-12-17",
+    "time": "11:15 AM - 12:00 PM PT",
+    "rto": "CAISO",
+    "committee": "Initiatives",
+    "source_url": "https://www.caiso.com/meetings-events/meetings",
+    "detail_url": "https://www.caiso.com/meetings-events/calendar/customer-support-bridge-ghg-phase-1-deployment-dec-17-2026-1115-am",
+    "materials_url": null,
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [],
+    "meeting_hydro_effective": null,
+    "meeting_hydro_basis": null
+  },
+  {
     "title": "Markets and Reliability Committee Meeting",
     "date": "2026-12-16",
-    "time": "9:00 a.m. - 12:00 p.m.",
+    "time": "9:00 a.m. - 11:45 a.m.",
     "rto": "PJM",
     "committee": "Markets and Reliability Committee",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={048EB86E-0878-458D-992C-F0F16EB14DF9}",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={B5366FE4-DE3A-4886-B19C-1B4E3C63264A}",
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "PJM Markets and Reliability Committee meetings regularly address energy price formation, ancillary services design, capacity market rules, and storage participation models that directly affect hydro and PSH revenue, compliance, and strategic options across the PJM footprint.",
     "meeting_screened_at": "2026-12-01 01:32:44",
@@ -3104,7 +3323,7 @@
         "filename": "20261216-item-04---1-capacity-alert-emergency-procedure---presentation.pdf",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-04---1-capacity-alert-emergency-procedure---presentation.pdf",
         "member_url": null,
-        "posted_date": "2026-12-09",
+        "posted_date": "2026-12-16",
         "hydro_relevant": null,
         "hydro_relevance_reason": null,
         "screened_at": null,
@@ -6310,6 +6529,25 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "Video - Settlement User Group - Dec 16, 2026",
+        "filename": "playback",
+        "url": "https://caiso.webex.com/recordingservice/sites/caiso/recording/12f919afe42044ca91309a24e00f8135/playback",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": false,
@@ -6464,7 +6702,27 @@
     "meeting_hydro_reason": "Training on the Large Load Portal is an operational/IT logistics topic with no bearing on market design, pricing, dispatch rules, ancillary-service accreditation, capacity mechanisms, or storage participation that would affect hydropower or pumped-storage revenue, compliance, or strategy.",
     "meeting_screened_at": "2026-12-03 14:22:04",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "other",
+        "title": "LIOO - Market Training 20261216",
+        "filename": "LIOO-Market-Training-20261216.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/16/LIOO-Market-Training-20261216.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-16",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": false,
     "meeting_hydro_basis": null
   },
@@ -12004,7 +12262,7 @@
     "date": "2026-12-11",
     "time": "2:00 PM",
     "rto": "ISO-NE",
-    "committee": "Planning Advisory Committee",
+    "committee": "Interregional Planning Stakeholder Advisory Committee",
     "source_url": "https://www.iso-ne.com/calendar",
     "detail_url": "https://www.iso-ne.com/calendar?eventId=165343",
     "materials_url": null,
@@ -15588,6 +15846,23 @@
       }
     ],
     "meeting_hydro_effective": false,
+    "meeting_hydro_basis": null
+  },
+  {
+    "title": "Resource Adequacy Analysis Subcommittee Meeting",
+    "date": "2026-12-10",
+    "time": "10:00 a.m. - 12:00 p.m.",
+    "rto": "PJM",
+    "committee": "Resource Adequacy Analysis Subcommittee",
+    "source_url": "https://www.pjm.com/calendar",
+    "detail_url": null,
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={72C4C69F-C7BE-4FF6-96AB-9D918CB8BCBC}",
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [],
+    "meeting_hydro_effective": null,
     "meeting_hydro_basis": null
   },
   {
@@ -25551,7 +25826,7 @@
     "committee": "DTS",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={808B46EC-AE3D-467A-B2B7-7B50C159DA8E}",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={2A9D9DB1-F6E5-4281-9759-196401746252}",
     "meeting_hydro_relevant": false,
     "meeting_hydro_reason": "The posted materials consist of an agenda, agenda document, an operator seminar announcement, and historical minutes from 2020 \u2014 none of which indicate substantive discussion of hydropower revenue, compliance obligations, or strategic market-design topics affecting hydro operations, pricing, or resource adequacy.",
     "meeting_screened_at": "2026-12-05 20:13:27",
@@ -55119,7 +55394,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-27 20:56:31",
+    "meeting_screened_at": "2026-12-17 17:39:25",
     "issues": [],
     "documents": [
       {
@@ -73991,7 +74266,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-27 20:56:52",
+    "meeting_screened_at": "2026-12-17 17:39:46",
     "issues": [],
     "documents": [
       {
@@ -81311,7 +81586,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-27 20:57:13",
+    "meeting_screened_at": "2026-12-17 17:40:07",
     "issues": [],
     "documents": [
       {
@@ -95025,7 +95300,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-12-16 20:44:59",
+    "meeting_screened_at": "2026-12-17 17:40:28",
     "issues": [],
     "documents": [
       {
