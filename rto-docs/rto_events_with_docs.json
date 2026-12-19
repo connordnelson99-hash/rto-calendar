@@ -1,5 +1,22 @@
 [
   {
+    "title": "MSC ZOOM Meeting - Hosted by WIEB",
+    "date": "2027-03-19",
+    "time": "11:00 AM - 12:30 PM CT",
+    "rto": "SPP Markets +",
+    "committee": "Markets+ State Committee",
+    "source_url": "https://www.spp.org/events/",
+    "detail_url": "https://www.spp.org/calendar-list/msc-zoom-meeting-hosted-by-wieb-20270319/",
+    "materials_url": "https://www.spp.org/calendar-list/msc-zoom-meeting-hosted-by-wieb-20270319/",
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [],
+    "meeting_hydro_effective": null,
+    "meeting_hydro_basis": null
+  },
+  {
     "title": "MSUF Net Conference",
     "date": "2027-03-17",
     "time": "2:00 PM - 4:00 PM CT",
@@ -476,6 +493,43 @@
     "meeting_hydro_basis": "meeting_screen"
   },
   {
+    "title": "Stakeholder Governance Working Group (SGWG) - January 4, 2027",
+    "date": "2027-01-04",
+    "time": "9:00 AM - 11:00 AM",
+    "rto": "MISO",
+    "committee": "Stakeholder Governance Working Group",
+    "source_url": "https://www.misoenergy.org/engage/tools/calendar/",
+    "detail_url": "https://www.misoenergy.org/link/30d29804b68f4c7290f904c5d9cc0c86.aspx",
+    "materials_url": "https://www.misoenergy.org/link/30d29804b68f4c7290f904c5d9cc0c86.aspx",
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [
+      {
+        "type": "minutes",
+        "title": "20270104 SGWG Item 01c Minutes 20261012",
+        "filename": "20270104 SGWG Item 01c Minutes 20261012.pdf",
+        "url": "https://cdn.misoenergy.org/20270104%20SGWG%20Item%2001c%20Minutes%2020261012788672.pdf",
+        "member_url": null,
+        "posted_date": "2026-10-14",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
+    "meeting_hydro_effective": null,
+    "meeting_hydro_basis": null
+  },
+  {
     "title": "Installed Capacity Working Group",
     "date": "2027-01-03",
     "time": "10:00 AM - 12:00 PM",
@@ -535,6 +589,23 @@
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
     "materials_url": null,
+    "meeting_hydro_relevant": null,
+    "meeting_hydro_reason": null,
+    "meeting_screened_at": null,
+    "issues": [],
+    "documents": [],
+    "meeting_hydro_effective": null,
+    "meeting_hydro_basis": null
+  },
+  {
+    "title": "ERCOT observed holiday as defined by Protocol Section 2",
+    "date": "2027-01-01",
+    "time": null,
+    "rto": "ERCOT",
+    "committee": "IBRWG Inverter-Based Resource Working Group",
+    "source_url": "https://www.ercot.com/calendar",
+    "detail_url": "https://www.ercot.com/calendar/01012027-ERCOT-observed-holiday-as",
+    "materials_url": "https://www.ercot.com/calendar/01012027-ERCOT-observed-holiday-as",
     "meeting_hydro_relevant": null,
     "meeting_hydro_reason": null,
     "meeting_screened_at": null,
@@ -681,7 +752,27 @@
     "meeting_hydro_reason": "CAISO's Interconnection Customer User Group addresses queue reform, interconnection deliverability, and participation pathways (Order 2023 implementation) that directly affect hydro and storage facilities seeking to interconnect or uprate at existing plants.",
     "meeting_screened_at": "2026-12-08 01:22:36",
     "issues": [],
-    "documents": [],
+    "documents": [
+      {
+        "type": "agenda",
+        "title": "Agenda - Interconnection Customer User Group - Dec 22, 2026",
+        "filename": "agenda-interconnection-customer-user-group-dec-22-2026.pdf",
+        "url": "https://www.caiso.com/documents/agenda-interconnection-customer-user-group-dec-22-2026.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-18",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      }
+    ],
     "meeting_hydro_effective": true,
     "meeting_hydro_basis": "meeting_screen"
   },
@@ -780,7 +871,7 @@
         "filename": "20261221-item-01---2026-rtep-window-1-update.pdf",
         "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261221/20261221-item-01---2026-rtep-window-1-update.pdf",
         "member_url": null,
-        "posted_date": "2026-12-17",
+        "posted_date": "2026-12-18",
         "hydro_relevant": null,
         "hydro_relevance_reason": null,
         "screened_at": null,
@@ -1400,6 +1491,25 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "IBR Negative Sequence Current Injection (NSCI) Capabilities, Siemens Gamesa Perspective",
+        "filename": "IBR-Negative-Sequence-Current-Injection-NSCI-Capabilities-Siemens-Gamesa-Perspective.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/18/IBR-Negative-Sequence-Current-Injection-NSCI-Capabilities-Siemens-Gamesa-Perspective.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-18",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": false,
@@ -1410,7 +1520,7 @@
     "date": "2026-12-18",
     "time": "9:30 AM",
     "rto": "ERCOT",
-    "committee": "IBRWG Inverter-Based Resource Working Group",
+    "committee": "Supply Analysis Working Group",
     "source_url": "https://www.ercot.com/calendar",
     "detail_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
     "materials_url": "https://www.ercot.com/calendar/12182026-LLWG-Meeting",
@@ -1456,6 +1566,25 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "9. ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17 FINAL",
+        "filename": "9.-ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17-FINAL.pptx",
+        "url": "https://www.ercot.com/files/docs/2026/12/17/9.-ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17-FINAL.pptx",
+        "member_url": null,
+        "posted_date": "2026-12-17",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": false,
@@ -1464,7 +1593,7 @@
   {
     "title": "Extended Day-Ahead Market Congestion Revenue Allocation",
     "date": "2026-12-18",
-    "time": "10:00 AM - 12:00 PM PT",
+    "time": "10:00 AM - 1:00 PM PT",
     "rto": "CAISO",
     "committee": "Initiatives",
     "source_url": "https://www.caiso.com/meetings-events/meetings",
@@ -9183,6 +9312,25 @@
         "evidence": [],
         "issues": [],
         "stakeholders": []
+      },
+      {
+        "type": "minutes",
+        "title": "Minutes",
+        "filename": "20260923-minutes.pdf",
+        "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/rmc/2026/20261215/20260923-minutes.pdf",
+        "member_url": null,
+        "posted_date": "2026-12-17",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
       }
     ],
     "meeting_hydro_effective": true,
@@ -11252,10 +11400,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -11282,10 +11430,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -11312,10 +11460,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -11468,7 +11616,7 @@
     "committee": "IPSAC - NY/NE",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={0AFB2AC5-60EE-4241-907F-D2C0D0E24726}",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={7A1ED19B-1DD9-4893-8DA4-2FBD77845CC5}",
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Queue interconnection studies, FERC Order 1920 planning coordination, and ISO/RTO planning processes directly affect transmission expansion and deliverability for hydro resources across the Northeast, while the multi-RTO coordination protocol addresses market seams relevant to hydro participation in NYISO and PJM.",
     "meeting_screened_at": "2026-12-08 23:14:18",
@@ -13908,12 +14056,12 @@
   {
     "title": "SRRTEP-S Meeting",
     "date": "2026-12-10",
-    "time": "9:00 a.m. - 4:00 p.m.",
+    "time": "9:00 a.m. - 12:00 p.m.",
     "rto": "PJM",
     "committee": "SRRTEP-S",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={AF41C686-3FD9-4D34-B20C-FA10C4A2A1B7}",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={0AFB2AC5-60EE-4241-907F-D2C0D0E24726}",
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "SRRTEP-S (PJM's Southern Regional Reliability, Planning & Security working group) addresses transmission planning and resource adequacy, and the reliability-analysis update and local planning assumptions may touch hydro-relevant topics such as resource adequacy constructs, transmission expansion affecting deliverability, or seasonal energy-adequacy outlooks that influence hydro revenue and strategic positioning in PJM.",
     "meeting_screened_at": "2026-12-08 23:14:23",
@@ -16289,10 +16437,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -16319,10 +16467,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -16368,10 +16516,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -16398,10 +16546,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -16428,10 +16576,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -16458,10 +16606,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -16488,10 +16636,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -20377,6 +20525,25 @@
         "ai_summary": null,
         "hydro_read_through": null,
         "source_names_hydro": false,
+        "topics": [],
+        "directness": null,
+        "evidence": [],
+        "issues": [],
+        "stakeholders": []
+      },
+      {
+        "type": "other",
+        "title": "MWG Meeting Notes 12-09-26",
+        "filename": "MWG-Meeting-Notes-12.9.26.docx",
+        "url": "https://www.ercot.com/files/docs/2026/12/17/MWG-Meeting-Notes-12.9.26.docx",
+        "member_url": null,
+        "posted_date": "2026-12-17",
+        "hydro_relevant": null,
+        "hydro_relevance_reason": null,
+        "screened_at": null,
+        "ai_summary": null,
+        "hydro_read_through": null,
+        "source_names_hydro": null,
         "topics": [],
         "directness": null,
         "evidence": [],
@@ -29380,12 +29547,12 @@
   {
     "title": "Resource Adequacy Analysis Subcommittee Meeting",
     "date": "2026-12-07",
-    "time": "9:00 a.m. - 10:00 a.m.",
+    "time": "10:00 a.m. - 12:00 p.m.",
     "rto": "PJM",
     "committee": "Resource Adequacy Analysis Subcommittee",
     "source_url": "https://www.pjm.com/calendar",
     "detail_url": null,
-    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={2A9D9DB1-F6E5-4281-9759-196401746252}",
+    "materials_url": "https://www.pjm.com/forms/registration/Meeting%20Registration.aspx?ID={72C4C69F-C7BE-4FF6-96AB-9D918CB8BCBC}",
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Resource adequacy analysis directly impacts hydro revenue, accreditation, and strategic planning through ELCC/UCAP calculations, seasonal energy studies, and capacity-market parameters that determine how PSH and conventional hydro are valued and procured.",
     "meeting_screened_at": "2026-11-21 18:49:06",
@@ -55524,7 +55691,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-11-27 20:56:10",
+    "meeting_screened_at": "2026-12-19 16:12:48",
     "issues": [],
     "documents": [
       {
@@ -55561,7 +55728,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-12-17 17:39:25",
+    "meeting_screened_at": "2026-12-19 16:13:10",
     "issues": [],
     "documents": [
       {
@@ -57726,10 +57893,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
@@ -74433,7 +74600,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-12-17 17:39:46",
+    "meeting_screened_at": "2026-12-19 16:13:31",
     "issues": [],
     "documents": [
       {
@@ -81753,7 +81920,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-12-17 17:40:07",
+    "meeting_screened_at": "2026-12-19 16:13:52",
     "issues": [],
     "documents": [
       {
@@ -95467,7 +95634,7 @@
     "materials_url": null,
     "meeting_hydro_relevant": true,
     "meeting_hydro_reason": "Auto-flagged: FERC markets-policy item; doc-level screener decides per-article relevance.",
-    "meeting_screened_at": "2026-12-17 17:40:28",
+    "meeting_screened_at": "2026-12-19 16:14:13",
     "issues": [],
     "documents": [
       {
@@ -104825,10 +104992,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
@@ -176994,10 +177161,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
@@ -239277,10 +239444,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
@@ -239377,10 +239544,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
@@ -239757,10 +239924,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
@@ -277904,10 +278071,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -277971,10 +278138,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -278070,10 +278237,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -278222,10 +278389,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -290097,10 +290264,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
@@ -290127,10 +290294,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -290177,10 +290344,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -306383,10 +306550,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
@@ -306433,10 +306600,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
@@ -306794,10 +306961,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
@@ -333548,10 +333715,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333588,10 +333755,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333618,10 +333785,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333688,10 +333855,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333728,10 +333895,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333758,10 +333925,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333828,10 +333995,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333898,10 +334065,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333938,10 +334105,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -333978,10 +334145,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334018,10 +334185,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334178,10 +334345,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334218,10 +334385,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334258,10 +334425,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334388,10 +334555,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334428,10 +334595,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334468,10 +334635,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334508,10 +334675,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334548,10 +334715,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334588,10 +334755,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334628,10 +334795,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334668,10 +334835,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334708,10 +334875,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334778,10 +334945,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334818,10 +334985,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334858,10 +335025,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334898,10 +335065,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334938,10 +335105,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -334978,10 +335145,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335018,10 +335185,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335058,10 +335225,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335098,10 +335265,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335138,10 +335305,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335178,10 +335345,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335218,10 +335385,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335276,10 +335443,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335316,10 +335483,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335356,10 +335523,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335426,10 +335593,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335466,10 +335633,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335506,10 +335673,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335546,10 +335713,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335586,10 +335753,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335626,10 +335793,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335666,10 +335833,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335706,10 +335873,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335746,10 +335913,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335786,10 +335953,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335826,10 +335993,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335866,10 +336033,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335906,10 +336073,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335946,10 +336113,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -335986,10 +336153,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336026,10 +336193,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336066,10 +336233,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336106,10 +336273,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336146,10 +336313,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336186,10 +336353,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336226,10 +336393,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336266,10 +336433,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336306,10 +336473,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336346,10 +336513,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336386,10 +336553,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336426,10 +336593,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336466,10 +336633,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336506,10 +336673,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336546,10 +336713,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336586,10 +336753,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336626,10 +336793,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336666,10 +336833,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336706,10 +336873,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336746,10 +336913,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336786,10 +336953,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336826,10 +336993,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336866,10 +337033,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336906,10 +337073,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336946,10 +337113,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -336986,10 +337153,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -337026,10 +337193,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -337066,10 +337233,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -337106,10 +337273,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -337146,10 +337313,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -337186,10 +337353,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -337226,10 +337393,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -344769,10 +344936,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
@@ -354699,10 +354866,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -354739,10 +354906,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -354779,10 +354946,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -354809,10 +354976,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -355299,10 +355466,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -355449,10 +355616,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -355549,10 +355716,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358603,10 +358770,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358643,10 +358810,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358683,10 +358850,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358743,10 +358910,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358783,10 +358950,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358823,10 +358990,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358883,10 +359050,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358923,10 +359090,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -358963,10 +359130,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -359003,10 +359170,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -359253,10 +359420,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -359293,10 +359460,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -359333,10 +359500,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -359373,10 +359540,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -359503,10 +359670,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -378801,10 +378968,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -378831,10 +378998,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -383095,10 +383262,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -386521,10 +386688,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386588,10 +386755,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386618,10 +386785,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386697,10 +386864,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386727,10 +386894,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386764,10 +386931,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386794,10 +386961,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -386831,10 +386998,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394347,10 +394514,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394414,10 +394581,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394444,10 +394611,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394493,10 +394660,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394523,10 +394690,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394566,10 +394733,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394596,10 +394763,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -394626,10 +394793,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -400889,10 +401056,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -400938,10 +401105,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -400968,10 +401135,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -401063,10 +401230,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -401093,10 +401260,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -401130,10 +401297,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -401173,10 +401340,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -401203,10 +401370,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -401252,10 +401419,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -401381,10 +401548,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
@@ -403699,10 +403866,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -403856,10 +404023,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -403916,10 +404083,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -404598,10 +404765,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -404647,10 +404814,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -404696,10 +404863,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -405463,10 +405630,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -405540,20 +405707,20 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -405640,20 +405807,20 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           },
           {
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -406050,10 +406217,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -406090,10 +406257,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           },
           {
@@ -406287,10 +406454,10 @@
             "rto": "PJM",
             "native_id": "c5bb612d-5342-4b56-850e-4e520e902ec6",
             "canonical_name": "Implementation of Connect and Manage Framework for Large Load Interconnections",
-            "status": "awaiting implementation & ferc approval",
+            "status": "closed",
             "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=c5bb612d-5342-4b56-850e-4e520e902ec6"
           }
         ],
@@ -406347,10 +406514,10 @@
             "rto": "PJM",
             "native_id": "23fc7fe8-f851-4a46-b2aa-33ea23b606b7",
             "canonical_name": "Expansion of Provisional Service",
-            "status": "on-hold",
-            "stakeholder_phase": "on hold",
+            "status": "canceled",
+            "stakeholder_phase": "completed",
             "committee_owner": "other",
-            "is_open": 1,
+            "is_open": 0,
             "url": "https://www.pjm.com/committees-and-groups/issue-tracking/issue-tracking-details.aspx?Issue=23fc7fe8-f851-4a46-b2aa-33ea23b606b7"
           }
         ],
